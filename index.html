@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tata Capital Limited – Personal Loan Application &amp; Key Fact Statement</title>
+<title>Tata Capital Limited – Personal Loan Application &amp; Repayment Schedule</title>
 <style>
 :root{
-  --bg:#f1f5f9;
+  --bg:#eef2f7;
   --card:#ffffff;
   --tx:#0f172a;
   --mu:#475569;
-  --bd:#d6dee8;
+  --bd:#cbd5e1;
   --bl:#0046ad;
   --bl-dark:#002663;
   --yl:#c7d400;
-  --sh:#eef4fb;
+  --sh:#eff6ff;
   --gr:#128c4a;
   --inp:#ffffff;
   --sub:#f8fafc;
@@ -41,19 +41,19 @@ body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",sys
 .tb a{color:#fff;font-weight:700;text-decoration:none}
 .lgs{padding:2px 6px;font-size:.74rem;border-radius:4px;background:#fff;color:#0f172a;border:0}
 
-.hd{background:var(--bl);color:#fff;position:sticky;top:0;z-index:25;box-shadow:0 3px 12px rgba(0,0,0,.18)}
+.hd{background:var(--bl);color:#fff;position:sticky;top:0;z-index:25;box-shadow:0 4px 14px rgba(0,38,99,.22)}
 .hd-in{max-width:580px;margin:0 auto;padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .brand{display:flex;flex-direction:column;text-decoration:none}
-.brand-name{font-family:"Arial Black","Segoe UI",sans-serif;font-weight:900;font-size:1.15rem;letter-spacing:.03em;color:#fff;line-height:1.05}
+.brand-name{font-family:"Arial Black","Segoe UI",sans-serif;font-weight:900;font-size:1.18rem;letter-spacing:.03em;color:#fff;line-height:1.05}
 .brand-name span{font-weight:600}
-.brand-sub{font-size:.63rem;color:rgba(255,255,255,.88);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+.brand-sub{font-size:.63rem;color:rgba(255,255,255,.9);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
 .brand-line{width:100%;height:3.5px;background:var(--yl);margin-top:3px}
 .hd-right{display:flex;align-items:center;gap:7px}
 .dm-btn{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;cursor:pointer;white-space:nowrap}
 .ic-btn{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;border:0;font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
 
 /* 3-Dot Menu & Modals */
-.menu-pop{position:fixed;top:92px;right:14px;z-index:50;width:270px;background:var(--card);border:1px solid var(--bd);border-radius:10px;box-shadow:0 14px 32px rgba(0,0,0,.24);display:none;overflow:hidden}
+.menu-pop{position:fixed;top:92px;right:14px;z-index:50;width:275px;background:var(--card);border:1px solid var(--bd);border-radius:10px;box-shadow:0 14px 32px rgba(0,0,0,.24);display:none;overflow:hidden}
 .menu-pop.open{display:block}
 .menu-pop button{width:100%;background:none;border:0;border-bottom:1px solid var(--bd);padding:12px 14px;text-align:left;font:600 .82rem/1.3 inherit;color:var(--tx);display:flex;justify-content:space-between;cursor:pointer}
 .menu-pop button:last-child{border-bottom:0}
@@ -69,7 +69,7 @@ html.dark .modal-hd h3{color:#60a5fa}
 
 /* Container & Step Progress */
 .wrap{max-width:580px;margin:0 auto;padding:12px 14px 48px}
-.prog-wrap{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:12px;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+.prog-wrap{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:12px;box-shadow:0 2px 8px rgba(15,23,42,.05)}
 .prog-top{display:flex;justify-content:space-between;font-size:.74rem;font-weight:700;color:var(--bl);margin-bottom:6px}
 html.dark .prog-top{color:#60a5fa}
 .prog-bar{height:6px;background:var(--bd);border-radius:99px;overflow:hidden}
@@ -82,7 +82,7 @@ html.dark .prog-top{color:#60a5fa}
 .hero-banner{
   border-radius:12px;padding:20px 18px 46px;color:#fff;position:relative;overflow:hidden;
   background:
-    radial-gradient(circle at 88% 28%, rgba(199,212,0,.9) 0 16px, transparent 17px),
+    radial-gradient(circle at 88% 28%, rgba(199,212,0,.92) 0 16px, transparent 17px),
     linear-gradient(135deg, transparent 64%, var(--yl) 64.2% 69%, transparent 69.2%),
     linear-gradient(125deg, #169be0 0%, #0b6ec7 55%, #0046ad 100%);
 }
@@ -107,7 +107,6 @@ html.dark .prog-top{color:#60a5fa}
 .inp-std:focus,select.inp-std:focus{border-color:var(--bl)}
 input[type=file].inp-std{padding:8px;border-style:dashed;font-size:.82rem}
 
-/* Fixed / Locked Rate Pill */
 .locked-rate-box{
   display:flex;align-items:center;justify-content:space-between;
   padding:11px 13px;border:1.5px solid var(--bl);border-radius:8px;
@@ -126,7 +125,7 @@ html.dark .locked-rate-box{color:#93c5fd}
 html.dark .ym-tog button{color:#93c5fd}
 .ym-tog button.on{background:var(--bl);color:#fff!important}
 
-/* Live Step 1 EMI + Insurance Breakdown Box */
+/* Live Step 1 EMI + Insurance Breakdown Box (Hidden until Loan Amount & Tenure entered) */
 .emi-box{margin-top:16px;background:var(--sub);border:1.5px solid var(--bl);border-radius:10px;padding:14px 12px;text-align:center}
 .emi-box small{display:block;color:var(--mu);font-size:.78rem}
 .emi-box b.big-emi{display:block;font-size:1.75rem;color:var(--bl);margin:2px 0}
@@ -138,7 +137,6 @@ html.dark .emi-box b.big-emi{color:#60a5fa}
 .emi-stat.ins-hi strong{color:var(--bl)}
 html.dark .emi-stat.ins-hi strong{color:#93c5fd}
 
-/* KFS & Summary Panels */
 .kfs-panel{background:var(--sh);border:1.5px solid var(--bl);border-radius:10px;padding:12px;margin:12px 0}
 .kfs-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .kfs-hd h4{margin:0;font-size:.82rem;color:var(--bl);text-transform:uppercase;letter-spacing:.03em}
@@ -155,7 +153,6 @@ html.dark .kfs-hd h4{color:#93c5fd}
 .radio-row label{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;color:var(--tx);cursor:pointer}
 .pv img{height:62px;border:1px solid var(--bd);border-radius:6px;margin:6px 6px 0 0}
 
-/* Comprehensive Terms, Insurance & Undertaking Box (Inspired by 8486.jpg) */
 .tc-box{border:1px solid var(--bd);border-radius:8px;background:var(--sub);padding:13px;max-height:310px;overflow:auto;font-size:.76rem;line-height:1.58;color:var(--tx);margin:10px 0}
 .tc-box h4{margin:12px 0 5px;font-size:.82rem;color:var(--bl);text-transform:uppercase;letter-spacing:.03em;border-bottom:1px solid var(--bd);padding-bottom:3px}
 .tc-box h4:first-child{margin-top:0}
@@ -217,7 +214,7 @@ html.dark .tc-box h4{color:#60a5fa}
 <!-- 3-Dot Menu -->
 <div class="menu-pop" id="menuPop">
   <button type="button" data-modal="contactModal"><span>🏢 Contact &amp; Head Office</span><span>→</span></button>
-  <button type="button" data-modal="insuranceModal"><span>🛡️ Life & Health Insurance Charge (Payment Before Loan)s &amp; Benefits</span><span>→</span></button>
+  <button type="button" data-modal="insuranceModal"><span>🛡️ Life &amp; Health Insurance Charge &amp; Benefits</span><span>→</span></button>
   <button type="button" data-modal="termsModal"><span>📜 Loan Terms &amp; Undertaking</span><span>→</span></button>
 </div>
 
@@ -244,12 +241,12 @@ html.dark .tc-box h4{color:#60a5fa}
 <div class="modal-bg" id="insuranceModal">
   <div class="modal-box">
     <div class="modal-hd">
-      <h3>Life & Health Insurance Charge (Payment Before Loan)s &amp; Benefits</h3>
+      <h3>Life &amp; Health Insurance Charge &amp; Benefits</h3>
       <button type="button" class="modal-x" data-close="insuranceModal">✕</button>
     </div>
     <div class="tc-box" style="max-height:none">
-      <h4>One-Time Credit Shield &amp; Life/Health Insurance</h4>
-      <p style="margin:4px 0">A one-time insurance charge applies based on the loan slab you select. It is kept completely separate from your loan principal and monthly EMI:</p>
+      <h4>Life &amp; Health Insurance Charge (Payment Before Loan)</h4>
+      <p style="margin:4px 0">A one-time Life &amp; Health Insurance charge applies based on the loan slab you select and must be paid prior to loan disbursement. It is kept separate from your loan principal and monthly EMI:</p>
       <table class="kv-tbl" style="margin:8px 0">
         <tr><th>Loan Amount Slab</th><th>Insurance Cover</th><th>One-Time Fee</th></tr>
         <tr><td>₹10,000 – ₹1,00,000</td><td>₹10,00,000 (10 Lakh)</td><td>₹2,499</td></tr>
@@ -259,8 +256,10 @@ html.dark .tc-box h4{color:#60a5fa}
         <tr><td>Above ₹15,00,000</td><td>₹50,00,000+ (+₹10L / ₹5L)</td><td>₹14,999+</td></tr>
       </table>
       <ul>
-        <li><strong>Loan Protection on Death:</strong> In case of unforeseen death of the borrower during the loan tenure, the outstanding loan is closed and the remaining insured benefit is paid to the registered family nominee.</li>
-        <li><strong>Accidental Disability &amp; Critical Illness Cover:</strong> Protection against permanent disability or critical illness as per insurer policy terms.</li>
+        <li><strong>Loan protection on death:</strong> In case of unforeseen death of the borrower during the loan tenor, the outstanding loan is covered by the insurer as per policy terms, so the family is not burdened with repayment.</li>
+        <li><strong>Accidental disability cover:</strong> Protection against accidental permanent disability that affects the ability to repay, as per policy terms.</li>
+        <li><strong>Financial security for your family:</strong> The nominee named in this form can claim the benefit on the borrower's behalf.</li>
+        <li><strong>Cover during the loan tenor:</strong> Cover is available for the loan period, from loan disbursal until the loan is closed.</li>
       </ul>
     </div>
   </div>
@@ -275,8 +274,10 @@ html.dark .tc-box h4{color:#60a5fa}
     <div class="tc-box" style="max-height:none">
       <h4>Loan Terms &amp; Conditions</h4>
       <ol>
-        <li><strong>Interest &amp; EMI:</strong> Fixed 6.99% p.a. on a reducing balance basis. Monthly EMI falls due on the <strong>10th of each month</strong> starting next month.</li>
-        <li><strong>Document Verification &amp; KYC:</strong> Loan moves forward for disbursement only after verification of PAN, Aadhaar, address, and bank documents.</li>
+        <li><strong>Interest &amp; EMI:</strong> Interest is charged at 6.99% per annum on a reducing balance basis. The EMI shown is calculated automatically from your loan amount and tenor and is indicative; the final EMI and repayment schedule will be as per the sanction letter and loan agreement.</li>
+        <li><strong>EMI due date:</strong> The EMI is due on the 10th of every month. The first EMI falls due on the 10th of the month following the application month; the last EMI date is shown in the loan summary.</li>
+        <li><strong>Lender's discretion:</strong> Grant of the loan is at the sole discretion of <strong>Tata Capital Limited</strong>, which may reject the application without assigning any reason.</li>
+        <li><strong>Document verification:</strong> Your loan will be processed only after your KYC and other documents are verified. Incomplete, incorrect or unverifiable documents may delay or lead to rejection of the application.</li>
         <li><strong>Direct Bank Account Transfer:</strong> Approved loan amount is credited directly into the applicant's verified bank account.</li>
       </ol>
     </div>
@@ -294,7 +295,7 @@ html.dark .tc-box h4{color:#60a5fa}
   </div>
 
   <!-- =========================================================
-       STEP 1: LOAN AMOUNT, TENURE, LIVE EMI + INSURANCE CHARGES
+       STEP 1: LOAN AMOUNT, TENURE (BLANK UNTIL ENTERED)
        ========================================================= -->
   <section class="step active" id="step1">
     <div class="hero-banner">
@@ -313,6 +314,7 @@ html.dark .tc-box h4{color:#60a5fa}
 
       <label class="lbl" for="loanProduct">Loan Product Type <b>*</b></label>
       <select class="inp-std" id="loanProduct">
+        <option value="" selected disabled>-- Select Loan Type --</option>
         <option value="Personal Loan">Personal Loan</option>
         <option value="Business Loan">Business Loan</option>
         <option value="Home Loan">Home Loan</option>
@@ -343,30 +345,33 @@ html.dark .tc-box h4{color:#60a5fa}
         <span class="lock-badge">🔒 FIXED RATE</span>
       </div>
 
-      <!-- LIVE EMI + INSURANCE CHARGES BREAKDOWN (Shown as soon as Loan Amount is entered) -->
-      <div class="emi-box">
+      <!-- LIVE EMI + INSURANCE CHARGES BREAKDOWN (Hidden until Loan Amount & Tenure entered) -->
+      <div class="emi-box" id="s1EmiBox" style="display:none">
         <small>Monthly EMI (10th of Every Month)</small>
-        <b class="big-emi" id="emiOut">₹4,477</b>
+        <b class="big-emi" id="emiOut">₹0</b>
         <div class="emi-grid">
           <div class="emi-stat">
             Total Interest (6.99%)
-            <strong id="intOut">₹7,443</strong>
+            <strong id="intOut">₹0</strong>
           </div>
           <div class="emi-stat">
             Total Loan Repayment
-            <strong id="totOut">₹1,07,443</strong>
+            <strong id="totOut">₹0</strong>
           </div>
           <div class="emi-stat ins-hi">
             Life &amp; Health Insurance Cover
-            <strong id="s1InsCover">₹10,00,000 (10 Lakh)</strong>
+            <strong id="s1InsCover">-</strong>
           </div>
           <div class="emi-stat ins-hi">
-            Life & Health Insurance Charge (Payment Before Loan) (Separate)
-            <strong id="s1InsFee">₹2,499 (One-time)</strong>
+            Life &amp; Health Insurance Charge (Pay Before Loan)
+            <strong id="s1InsFee">-</strong>
           </div>
         </div>
       </div>
 
+      <div class="warn-bar" id="s1EligNote" style="display:none;margin-top:12px">
+        <strong>Eligibility Note:</strong> Applicant age must be 21–60 years and monthly income / KYC / bank details are verified prior to loan sanction and disbursement.
+      </div>
       <button type="button" class="btn-next" id="nextToStep2">Next: Applicant Personal &amp; KYC Details →</button>
     </div>
   </section>
@@ -377,7 +382,7 @@ html.dark .tc-box h4{color:#60a5fa}
   <section class="step" id="step2">
     <div class="card">
       <h2>Step 2: Applicant Personal &amp; KYC Details</h2>
-      <p class="sub-txt">Apni personal aur address details PAN/Aadhaar ke anusaar darj karein.</p>
+      <p class="sub-txt">Enter your personal and address details as per PAN and Aadhaar.</p>
 
       <div class="g2">
         <div class="f1">
@@ -435,6 +440,7 @@ html.dark .tc-box h4{color:#60a5fa}
         <div>
           <label class="lbl" for="residenceType">Residence Type</label>
           <select class="inp-std" id="residenceType">
+            <option value="" selected disabled>-- Select Residence Type --</option>
             <option value="Self / Family Owned">Self / Family Owned</option>
             <option value="Rented">Rented</option>
             <option value="Company Provided">Company Provided</option>
@@ -453,12 +459,13 @@ html.dark .tc-box h4{color:#60a5fa}
   <section class="step" id="step3">
     <div class="card">
       <h2>Step 3: Employment, Bank &amp; KYC Documents</h2>
-      <p class="sub-txt">Loan disbursement aur NACH e-Mandate ke liye bank aur document details darj karein.</p>
+      <p class="sub-txt">Enter employment, disbursement bank account, and document details.</p>
 
       <div class="g2">
         <div>
           <label class="lbl" for="empType">Employment Type <b>*</b></label>
           <select class="inp-std" id="empType">
+            <option value="" selected disabled>-- Select Employment Type --</option>
             <option value="Salaried">Salaried</option>
             <option value="Self-Employed Business">Self-Employed Business</option>
             <option value="Self-Employed Professional">Self-Employed Professional</option>
@@ -470,19 +477,20 @@ html.dark .tc-box h4{color:#60a5fa}
         </div>
         <div>
           <label class="lbl" for="monthlyIncome">Net Monthly Income (₹) <b>*</b></label>
-          <input class="inp-std" type="number" id="monthlyIncome" placeholder="e.g. 35000" required>
+          <input class="inp-std" type="number" id="monthlyIncome" placeholder="Enter monthly income" required>
         </div>
         <div>
           <label class="lbl" for="loanPurpose">Purpose of Loan <b>*</b></label>
-          <input class="inp-std" type="text" id="loanPurpose" value="Personal / Household Expenses" required>
+          <input class="inp-std" type="text" id="loanPurpose" placeholder="Purpose of loan" required>
         </div>
         <div>
           <label class="lbl" for="bankName">Bank Name <b>*</b></label>
-          <input class="inp-std" type="text" id="bankName" placeholder="e.g. SBI, HDFC, ICICI" required>
+          <input class="inp-std" type="text" id="bankName" placeholder="Enter bank name" required>
         </div>
         <div>
           <label class="lbl" for="accType">Account Type <b>*</b></label>
           <select class="inp-std" id="accType">
+            <option value="" selected disabled>-- Select Account Type --</option>
             <option value="Savings Account">Savings Account</option>
             <option value="Current Account">Current Account</option>
             <option value="Salary Account">Salary Account</option>
@@ -498,12 +506,20 @@ html.dark .tc-box h4{color:#60a5fa}
         </div>
 
         <div>
-          <label class="lbl" for="photoFile">Applicant Passport Photo (PDF mein lagegi)</label>
+          <label class="lbl" for="refName">Reference / Co-Applicant Name</label>
+          <input class="inp-std" type="text" id="refName" placeholder="Reference or family contact name">
+        </div>
+        <div>
+          <label class="lbl" for="refMobile">Reference Mobile Number</label>
+          <input class="inp-std" type="tel" id="refMobile" maxlength="10" inputmode="numeric" placeholder="10-digit mobile number">
+        </div>
+        <div>
+          <label class="lbl" for="photoFile">Applicant Passport Photo (Added to PDF)</label>
           <input class="inp-std" type="file" id="photoFile" accept="image/*">
           <div class="pv" id="pvPhoto"></div>
         </div>
         <div>
-          <label class="lbl" for="signFile">Applicant Signature (PDF mein lagegi)</label>
+          <label class="lbl" for="signFile">Applicant Signature (Added to PDF)</label>
           <input class="inp-std" type="file" id="signFile" accept="image/*">
           <div class="pv" id="pvSign"></div>
         </div>
@@ -525,16 +541,16 @@ html.dark .tc-box h4{color:#60a5fa}
   </section>
 
   <!-- =========================================================
-       STEP 4: TERMS, INSURANCE BENEFITS, UNDERTAKING & DECLARATION (8486.jpg STYLE)
+       STEP 4: TERMS, INSURANCE BENEFITS, UNDERTAKING & DECLARATION
        ========================================================= -->
   <section class="step" id="step4">
     <div class="card">
       <h2>Step 4: Terms, Undertaking &amp; Declaration</h2>
-      <p class="sub-txt">Insurance charges must be paid prior to loan disbursement. Please review the insurance benefits, terms, and undertaking below.</p>
+      <p class="sub-txt">Insurance charges must be paid prior to loan disbursement. Please select your insurance option, review the benefits and terms, and complete the undertaking.</p>
 
       <div class="kfs-panel">
         <div class="kfs-hd">
-          <h4>Key Fact Statement &amp; Insurance Summary</h4>
+          <h4>Loan &amp; Insurance Summary</h4>
           <span class="kfs-tag">TATA CAPITAL LIMITED</span>
         </div>
         <table class="kv-tbl" id="step4KfsTbl"></table>
@@ -636,7 +652,7 @@ html.dark .tc-box h4{color:#60a5fa}
           <h4>Undertaking &amp; Declaration</h4>
           <p style="margin:4px 0"><strong>Undertaking:</strong> I/We declare that all the particulars and information given in this Application Form are true, correct, complete and up-to-date in all respects and that I/We have not withheld any information whatsoever. I/We would like to know through telephonic calls, SMS, WhatsApp or any other mode about <strong>Tata Capital Limited</strong> loan offers and promotional schemes and hereby authorise Tata Capital Limited, its employees, agents and associates to do so. I/We confirm that the "National Do Not Call Registry" (NDNC) laid down by TRAI will not apply to such communication.</p>
           <p style="margin:4px 0"><strong>Declaration:</strong> I/We state that the contents and information given in this application form are true, correct and complete and shall be the basis of any loan/facility that <strong>Tata Capital Limited</strong> may decide to grant me/us. I/We shall submit, sign and execute all loan agreements and other documents as prescribed/required by Tata Capital Limited, and the applicable stamp duty shall be payable by me/us. I/We acknowledge that the grant of the loan is at the sole discretion of Tata Capital Limited, which reserves the right to reject my/our application without assigning any reason, and that processing fees, if any, are non-refundable. I/We authorise Tata Capital Limited to disclose information relating to me/us/our loan, including repayment history and defaults, to credit bureaus, financial institutions and third parties engaged for verification and administrative services. I/We have read, understood and agreed to be bound by the terms governing the loan/facility, and I/We have no objection to giving the documents required as per KYC guidelines issued by RBI.</p>
-</div>
+        </div>
 
         <div class="warn-bar">
           Please read all the terms above carefully. After you agree and submit, your loan will move forward <b>only after your documents are verified</b>.
@@ -649,7 +665,7 @@ html.dark .tc-box h4{color:#60a5fa}
           </label>
           <label class="chk-item">
             <input type="checkbox" id="chk2" required>
-            <span>I have read and agree to the Life & Health Insurance Charge (Payment Before Loan)s, Benefits, and Terms &amp; Conditions <b>*</b></span>
+            <span>I have read and agree to the Life &amp; Health Insurance Charge, Benefits, and Terms &amp; Conditions <b>*</b></span>
           </label>
           <label class="chk-item">
             <input type="checkbox" id="chk3" required>
@@ -677,7 +693,7 @@ html.dark .tc-box h4{color:#60a5fa}
   <section class="step" id="step5">
     <div class="card">
       <h2 style="color:var(--gr)">✓ Application Submitted &amp; Locked</h2>
-      <p class="sub-txt">Aapki Corporate PDF taiyaar hai. Neeche button se seedha PDF file aur detail message WhatsApp par bhejein.</p>
+      <p class="sub-txt">Your Corporate PDF is ready. Use the button below to share the PDF file and application summary on WhatsApp.</p>
 
       <div class="notice-ok">
         <b>Acknowledgement Number:</b> <span id="finalAppNo"></span><br>
@@ -690,6 +706,7 @@ html.dark .tc-box h4{color:#60a5fa}
 
       <button type="button" class="btn-next btn-wa" id="sharePdfDirectBtn">📲 SHARE PDF FILE + DETAILS ON WHATSAPP (8351926350)</button>
       <a href="#" target="_blank" rel="noopener" class="btn-next" id="waTextBtn" style="background:#0046ad">💬 OPEN WHATSAPP CHAT (8351926350)</a>
+      <button type="button" class="btn-back" id="printSummaryBtn">🖨️ Print Application Summary</button>
       <button type="button" class="btn-back" id="reDownloadPdfBtn">📄 Download Corporate PDF Again</button>
     </div>
   </section>
@@ -811,19 +828,17 @@ html.dark .tc-box h4{color:#60a5fa}
     var previewIns = P > 0 ? getInsuranceSlab(P, true) : {cover: 0, fee: 0};
     var activeIns = (P > 0 && isOpted) ? getInsuranceSlab(P, true) : {cover: 0, fee: 0};
 
-    /* Update Step 1 Live EMI + Insurance Slab Reference without forcing selection */
-    if(P > 0){
-      byId('s1InsCover').textContent = fmtINR(previewIns.cover) + ' (' + Math.round(previewIns.cover / 100000) + ' Lakh)';
-      byId('s1InsFee').textContent = fmtINR(previewIns.fee) + ' (One-time)';
-    } else {
-      byId('s1InsCover').textContent = 'Select Amount';
-      byId('s1InsFee').textContent = 'Select Amount';
-    }
-
     if(P <= 0 || N <= 0){
+      if(byId('s1EmiBox')) byId('s1EmiBox').style.display = 'none';
+      if(byId('s1EligNote')) byId('s1EligNote').style.display = 'none';
       byId('emiOut').textContent = '₹0';
       return {P:0, N:0, annualR:annualR, emi:0, totalInt:0, totalPay:0, insOpted:isOpted, insCover:0, insFee:0, dates:dates, schedule:[]};
     }
+    if(byId('s1EmiBox')) byId('s1EmiBox').style.display = 'block';
+    if(byId('s1EligNote')) byId('s1EligNote').style.display = 'block';
+
+    byId('s1InsCover').textContent = fmtINR(previewIns.cover) + ' (' + Math.round(previewIns.cover / 100000) + ' Lakh)';
+    byId('s1InsFee').textContent = fmtINR(previewIns.fee) + ' (Pay Before Loan)';
 
     var r = (annualR / 12) / 100;
     var pow = Math.pow(1 + r, N);
@@ -864,16 +879,18 @@ html.dark .tc-box h4{color:#60a5fa}
 
   function refreshStep4Details(){
     var c = computeLoan();
+    var slabPreview = c.P > 0 ? getInsuranceSlab(c.P, true) : {cover: 0, fee: 0};
     byId('autoDateField').value = c.dates.todayStr;
     byId('step4KfsTbl').innerHTML = [
       ['Acknowledgement Number', appNumber],
       ['Application Date (Today)', c.dates.todayStr],
       ['Sanctioned Loan Principal', fmtINR(c.P)],
-      ['Interest Rate & APR (Fixed)', '6.99% p.a. (Reducing Yearly Balance) | APR: 6.99%'],
+      ['Interest Rate (Fixed)', '6.99% p.a. (Reducing Yearly Balance)'],
       ['Tenure & Monthly EMI (10th)', c.N + ' Months  |  ' + fmtINR(c.emi) + ' / Month'],
       ['First EMI Date → Last EMI Date', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
       ['Total Interest & Total Repayment', 'Interest: ' + fmtINR(c.totalInt) + '  |  Total Payable: ' + fmtINR(c.totalPay)],
-      ['Life & Health Insurance Cover', c.insOpted ? (fmtINR(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh) | One-Time Fee: ' + fmtINR(c.insFee) + ' (Separate)') : 'Opted Out (₹0)']
+      ['Life & Health Insurance Cover', c.insOpted ? (fmtINR(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh)') : (fmtINR(slabPreview.cover) + ' (' + Math.round(slabPreview.cover / 100000) + ' Lakh) – Select Option Below')],
+      ['Life & Health Insurance Charge (Pay Before Loan)', c.insOpted ? fmtINR(c.insFee) : (fmtINR(slabPreview.fee) + ' – Select Option Below')]
     ].map(function(row){
       return '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td></tr>';
     }).join('');
@@ -940,6 +957,11 @@ html.dark .tc-box h4{color:#60a5fa}
   });
 
   byId('nextToStep2').addEventListener('click', function(){
+    if(!byId('loanProduct').value){
+      alert('Please select a Loan Product Type.');
+      byId('loanProduct').focus();
+      return;
+    }
     var c = computeLoan();
     if(c.P < 10000 || c.N < 1){
       alert('Please enter a valid Loan Amount (minimum ₹10,000) and Tenure.');
@@ -981,7 +1003,17 @@ html.dark .tc-box h4{color:#60a5fa}
   byId('backToStep2').addEventListener('click', function(){ goStep(2); });
 
   byId('nextToStep4').addEventListener('click', function(){
-    var reqIds = ['companyName','monthlyIncome','bankName','accountNo','ifsc'];
+    if(!byId('empType').value){
+      alert('Please select Employment Type.');
+      byId('empType').focus();
+      return;
+    }
+    if(!byId('accType').value){
+      alert('Please select Account Type.');
+      byId('accType').focus();
+      return;
+    }
+    var reqIds = ['companyName','monthlyIncome','loanPurpose','bankName','accountNo','ifsc'];
     for(var i = 0; i < reqIds.length; i++){
       var el = byId(reqIds[i]);
       if(!el.value.trim()){
@@ -1035,7 +1067,7 @@ html.dark .tc-box h4{color:#60a5fa}
   bindPreview('aadhaarFile', 'pvAadhaar', 'doc');
 
   /* =========================================================
-     CORPORATE A-TO-Z PDF GENERATOR (ALIGNED COLUMNS + FULL T&C + UNDERTAKING)
+     CORPORATE A4 PORTRAIT PDF GENERATOR (HEADER, FOOTER, TABLES, CHART)
      ========================================================= */
   function drawCorporateHeaderFooter(doc, pageNum, totalPages, refNo){
     doc.setFillColor(0, 38, 99);
@@ -1096,7 +1128,6 @@ html.dark .tc-box h4{color:#60a5fa}
     var doc = new window.jspdf.jsPDF('p', 'mm', 'a4');
     var c = rec.calc;
 
-    /* Title Banner */
     doc.setFillColor(248, 250, 252);
     doc.setDrawColor(203, 213, 225);
     doc.roundedRect(14, 31, 182, 14, 2, 2, 'FD');
@@ -1109,7 +1140,6 @@ html.dark .tc-box h4{color:#60a5fa}
     doc.setTextColor(71, 85, 105);
     doc.text('Ack No: ' + rec.appNo + '  |  Date: ' + c.dates.todayStr + '  |  First EMI (10th): ' + c.dates.firstDueStr + '  |  Last EMI (10th): ' + c.dates.lastDueStr, 18, 42.2);
 
-    /* 4 KPI Cards */
     var kpis = [
       {lbl: 'LOAN PRINCIPAL', val: fmtRs(c.P), bg: [238, 244, 251], bd: [0, 70, 173], tc: [0, 70, 173]},
       {lbl: 'MONTHLY EMI (10TH)', val: fmtRs(c.emi), bg: [238, 244, 251], bd: [0, 70, 173], tc: [0, 70, 173]},
@@ -1131,7 +1161,6 @@ html.dark .tc-box h4{color:#60a5fa}
       doc.text(k.val, x + 21.7, 59.3, {align: 'center'});
     }
 
-    /* Section 1: Applicant KYC + Photo */
     var y1 = drawSectionTitle(doc, 65, 'SECTION 1: VERIFIED APPLICANT KYC, EMPLOYMENT & BANK DETAILS');
     if(photoDataUrl){
       try{
@@ -1155,16 +1184,16 @@ html.dark .tc-box h4{color:#60a5fa}
         ['Date of Birth & Gender', rec.dob + '   |   Gender: ' + rec.gender],
         ['Mobile & Email', '+91 ' + rec.mobile + '   |   ' + (rec.email || '-')],
         ['PAN Card & Aadhaar No.', rec.pan + '   |   [Aadhaar Redacted]'],
-        ['Residential Address', rec.address + ', ' + rec.city + ', ' + rec.state + ' - ' + rec.pincode + ' (' + rec.residenceType + ')'],
+        ['Residential Address', rec.address + ', ' + rec.city + ', ' + rec.state + ' - ' + rec.pincode + ' (' + (rec.residenceType || '-') + ')'],
         ['Employment & Income', rec.empType + ' (' + rec.companyName + ')   |   Monthly Income: ' + fmtRs(rec.monthlyIncome)],
-        ['Disbursement Bank A/C', rec.bankName + ' (' + rec.accType + ')   |   A/C: ' + rec.accountNo + '   |   IFSC: ' + rec.ifsc]
+        ['Disbursement Bank A/C', rec.bankName + ' (' + rec.accType + ')   |   A/C: ' + rec.accountNo + '   |   IFSC: ' + rec.ifsc],
+        ['Reference / Co-Applicant', rec.refName + (rec.refMobile !== '-' ? ('  |  +91 ' + rec.refMobile) : '')]
       ],
       theme: 'grid',
       headStyles: {fillColor: [0, 70, 173], textColor: 255, fontSize: 8.1},
       styles: {fontSize: 7.7, cellPadding: 1.75}
     });
 
-    /* Section 2: Loan & Insurance Summary */
     var y2 = drawSectionTitle(doc, doc.lastAutoTable.finalY + 4.5, 'SECTION 2: LOAN SANCTION, INSURANCE COVER & SCHEDULE SUMMARY');
     doc.autoTable({
       startY: y2,
@@ -1172,21 +1201,20 @@ html.dark .tc-box h4{color:#60a5fa}
       head: [['Loan & Insurance Parameter', 'Approved Terms & Figures']],
       body: [
         ['Loan Facility & Purpose', rec.loanProduct + ' (' + rec.loanPurpose + ')'],
-        ['Sanctioned Loan Principal', fmtRs(c.P) + '  (Life & Health Insurance Charge (Payment Before Loan) Kept Separate from Principal)'],
+        ['Sanctioned Loan Principal', fmtRs(c.P) + '  (Insurance Charge Kept Separate from Loan Principal)'],
         ['Tenure & Fixed Reducing Rate', c.N + ' Months   @   6.99% p.a. (Fixed Reducing Yearly Balance)'],
         ['Monthly EMI (10th of Month)', fmtRs(c.emi) + ' / Month'],
         ['First EMI Date & Last EMI Date', 'First Due: ' + c.dates.firstDueStr + '   |   Final Maturity Due: ' + c.dates.lastDueStr],
-        ['Total Interest & Total Payable', 'Total Interest: ' + fmtRs(c.totalInt) + '   |   Total Loan Repayment: ' + fmtRs(c.totalPay)],
-        ['Life & Health Insurance', 'Required Before Loan Disbursement  |  Cover: ' + fmtRs(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh)'],
-        ['Life & Health Insurance Fee (Pay Before Loan)', fmtRs(c.insFee) + ' (Payment required before loan; separate from EMI & Principal)'],
-        ['Registered Family Nominee', c.insOpted ? (rec.nomineeName + ' (' + rec.nomineeRel + ')') : 'Not Applicable']
+        ['Total Interest & Total Repayment', 'Total Interest: ' + fmtRs(c.totalInt) + '   |   Total Loan Repayment: ' + fmtRs(c.totalPay)],
+        ['Insurance Selection & Cover', rec.optInsurance + '  |  Cover: ' + fmtRs(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh)'],
+        ['Life & Health Insurance Charge (Pay Before Loan)', fmtRs(c.insFee) + '  (Must be paid prior to loan disbursement; separate from EMI & Principal)'],
+        ['Registered Family Nominee', rec.nomineeName + ' (' + rec.nomineeRel + ')']
       ],
       theme: 'grid',
       headStyles: {fillColor: [18, 140, 74], textColor: 255, fontSize: 8.1},
       styles: {fontSize: 7.7, cellPadding: 1.75}
     });
 
-    /* Section 3: Complete Loan Terms (1-15), Insurance Charge, Benefits, Insurance T&C, Undertaking & Declaration */
     var y3 = doc.lastAutoTable.finalY + 4.5;
     if(y3 > 205){ doc.addPage(); y3 = 32; }
     y3 = drawSectionTitle(doc, y3, 'SECTION 3: TERMS, UNDERTAKING & DECLARATION (TATA CAPITAL LIMITED)');
@@ -1197,47 +1225,31 @@ html.dark .tc-box h4{color:#60a5fa}
       head: [['Section / Clause', 'Complete Terms, Charges, Benefits, Undertaking & Declaration']],
       body: [
         ['Loan Terms & Conditions (1 to 15)',
-          '1. Interest & EMI: Interest is charged at ' + c.annualR + '% per annum on a reducing balance basis. The EMI shown is calculated automatically from your loan amount and tenor and is indicative; the final EMI and repayment schedule will be as per the sanction letter and loan agreement.
-' +
-          '2. EMI due date: The EMI is due on the 10th of every month. The first EMI falls due on the 10th of the month following the application month (' + c.dates.firstDueStr + '); the last EMI date is ' + c.dates.lastDueStr + '.
-' +
-          '3. Lender discretion: Grant of the loan is at the sole discretion of Tata Capital Limited, which may reject the application without assigning any reason.
-' +
-          '4. Document verification: Your loan will be processed only after your KYC and other documents are verified. Incomplete, incorrect or unverifiable documents may delay or lead to rejection of the application.
-' +
-          '5. KYC: I/We agree to provide documents required as per KYC guidelines issued by RBI and the document checklist.
-' +
-          '6. Agreements & stamp duty: I/We shall sign and execute all loan agreements and documents as required, and the applicable stamp duty shall be payable by me/us.
-' +
-          '7. Repayment: EMIs must be paid on the due date each month. Delay or default may attract charges and consequences as set out in the loan agreement and may be reported to credit bureaus.
-' +
-          '8. Prepayment & foreclosure: Prepayment or foreclosure of the loan, and any related charges, will be as per the terms of the loan agreement.
-' +
-          '9. Disclosure of information: I/We authorise disclosure of information about my/our loan, including repayment history and defaults, to credit bureaus, financial institutions and third parties engaged for verification and administrative services.
-' +
-          '10. Communication: I/We agree to be contacted by call, SMS, WhatsApp, email or any other mode about the loan, my application and promotional offers. The National Do Not Call Registry (NDNC) of TRAI shall not apply to such communication.
-' +
-          '11. Change of details: I/We shall promptly inform the lender in writing of any change in address, mobile number, email or employment details.
-' +
-          '12. True information: All particulars given in this application are true, correct, complete and up-to-date, and no information has been withheld.
-' +
-          '13. Bank account: The bank account given in the form is the applicant own account (' + rec.bankName + ' A/C ' + rec.accountNo + '). If the loan is approved, the amount will be credited only to this account.
-' +
-          '14. No payment through this form: No money is collected through this application form. Make payments only through the channels communicated in writing by the lender.
-' +
+          '1. Interest & EMI: Interest is charged at ' + c.annualR + '% per annum on a reducing balance basis. The EMI shown is calculated automatically from your loan amount and tenor and is indicative; the final EMI and repayment schedule will be as per the sanction letter and loan agreement.\n' +
+          '2. EMI due date: The EMI is due on the 10th of every month. The first EMI falls due on the 10th of the month following the application month (' + c.dates.firstDueStr + '); the last EMI date is ' + c.dates.lastDueStr + '.\n' +
+          '3. Lender discretion: Grant of the loan is at the sole discretion of Tata Capital Limited, which may reject the application without assigning any reason.\n' +
+          '4. Document verification: Your loan will be processed only after your KYC and other documents are verified. Incomplete, incorrect or unverifiable documents may delay or lead to rejection of the application.\n' +
+          '5. KYC: I/We agree to provide documents required as per KYC guidelines issued by RBI and the document checklist.\n' +
+          '6. Agreements & stamp duty: I/We shall sign and execute all loan agreements and documents as required, and the applicable stamp duty shall be payable by me/us.\n' +
+          '7. Repayment: EMIs must be paid on the due date each month. Delay or default may attract charges and consequences as set out in the loan agreement and may be reported to credit bureaus.\n' +
+          '8. Prepayment & foreclosure: Prepayment or foreclosure of the loan, and any related charges, will be as per the terms of the loan agreement.\n' +
+          '9. Disclosure of information: I/We authorise disclosure of information about my/our loan, including repayment history and defaults, to credit bureaus, financial institutions and third parties engaged for verification and administrative services.\n' +
+          '10. Communication: I/We agree to be contacted by call, SMS, WhatsApp, email or any other mode about the loan, my application and promotional offers. The National Do Not Call Registry (NDNC) of TRAI shall not apply to such communication.\n' +
+          '11. Change of details: I/We shall promptly inform the lender in writing of any change in address, mobile number, email or employment details.\n' +
+          '12. True information: All particulars given in this application are true, correct, complete and up-to-date, and no information has been withheld.\n' +
+          '13. Bank account: The bank account given in the form is the applicant own account (' + rec.bankName + ' A/C ' + rec.accountNo + '). If the loan is approved, the amount will be credited only to this account.\n' +
+          '14. No payment through this form: No money is collected through this application form. Make payments only through the channels communicated in writing by the lender.\n' +
           '15. Grievance: For any query or complaint, write to customercare@tatacapital.com or call/WhatsApp 8351926350.'
         ],
         ['Insurance Charge & Applicable Charges',
           'A one-time Life & Health Insurance charge (' + fmtRs(c.insFee) + ') applies to the loan and must be paid prior to loan disbursement. Applicable slab charges: Rs.10,000-Rs.1,00,000 (Rs.10L Cover / Rs.2,499 Fee); Rs.1,00,001-Rs.5,00,000 (Rs.20L Cover / Rs.4,999 Fee); Rs.5,00,001-Rs.10,00,000 (Rs.30L Cover / Rs.7,999 Fee); Rs.10,00,001-Rs.15,00,000 (Rs.40L Cover / Rs.11,499 Fee); Above Rs.15,00,000 (Rs.50L+ Cover / Rs.14,999+ Fee). Insurance charge and any applicable stamp duty/charges are kept separate from loan principal and EMI.'
         ],
         ['Insurance Benefits & Insurance Terms',
-          'Benefits: (a) Loan protection on death: In case of unfortunate death of the borrower during the loan tenor, the outstanding loan is covered by the insurer as per policy terms, so the family is not burdened with repayment. (b) Accidental disability cover: Protection against accidental permanent disability affecting ability to repay. (c) Financial security for your family: Nominee (' + (rec.nomineeName || '-') + ') can claim benefit on borrower behalf. (d) Cover during the loan tenor: From loan disbursal until loan closure.
-' +
+          'Benefits: (a) Loan protection on death: In case of unfortunate death of the borrower during the loan tenor, the outstanding loan is covered by the insurer as per policy terms, so the family is not burdened with repayment. (b) Accidental disability cover: Protection against accidental permanent disability affecting ability to repay. (c) Financial security for your family: Nominee (' + (rec.nomineeName || '-') + ') can claim benefit on borrower behalf. (d) Cover during the loan tenor: From loan disbursal until loan closure.\n' +
           'Insurance Terms: Policy document prevails for eligibility, waiting periods and exclusions. Claims require death/medical certificate, ID proof, claim form and insurer verification. Claims from non-disclosure, false information or excluded events may be rejected. One-time insurance charge is non-refundable once policy is issued. Nominee changes must be in writing. Cover ends on loan closure or end of tenor, whichever is earlier.'
         ],
         ['Undertaking & Declaration',
-          'Undertaking: I/We (' + rec.fullName + ') declare that all the particulars and information given in this Application Form are true, correct, complete and up-to-date in all respects and that I/We have not withheld any information whatsoever. I/We would like to know through telephonic calls, SMS, WhatsApp or any other mode about Tata Capital Limited loan offers and promotional schemes and hereby authorise Tata Capital Limited, its employees, agents and associates to do so. I/We confirm that the National Do Not Call Registry (NDNC) laid down by TRAI will not apply to such communication.
-' +
+          'Undertaking: I/We (' + rec.fullName + ') declare that all the particulars and information given in this Application Form are true, correct, complete and up-to-date in all respects and that I/We have not withheld any information whatsoever. I/We would like to know through telephonic calls, SMS, WhatsApp or any other mode about Tata Capital Limited loan offers and promotional schemes and hereby authorise Tata Capital Limited, its employees, agents and associates to do so. I/We confirm that the National Do Not Call Registry (NDNC) laid down by TRAI will not apply to such communication.\n' +
           'Declaration: I/We state that the contents and information given in this application form are true, correct and complete and shall be the basis of any loan/facility that Tata Capital Limited may decide to grant me/us. I/We shall submit, sign and execute all loan agreements and other documents as prescribed/required by Tata Capital Limited, and the applicable stamp duty shall be payable by me/us. I/We acknowledge that the grant of the loan is at the sole discretion of Tata Capital Limited, which reserves the right to reject my/our application without assigning any reason, and that processing fees, if any, are non-refundable. I/We authorise Tata Capital Limited to disclose information relating to me/us/our loan, including repayment history and defaults, to credit bureaus, financial institutions and third parties engaged for verification and administrative services. I/We have read, understood and agreed to be bound by the terms governing the loan/facility, and I/We have no objection to giving the documents required as per KYC guidelines issued by RBI.'
         ]
       ],
@@ -1247,8 +1259,21 @@ html.dark .tc-box h4{color:#60a5fa}
       columnStyles: {0: {fontStyle: 'bold', cellWidth: 42}}
     });
 
-    /* Signature & Place Box */
-    var sy = doc.lastAutoTable.finalY + 4;
+    var ctrlY = doc.lastAutoTable.finalY + 4;
+    if(ctrlY > 238){ doc.addPage(); ctrlY = 32; }
+    doc.setFillColor(239, 246, 255);
+    doc.setDrawColor(0, 70, 173);
+    doc.roundedRect(14, ctrlY, 182, 13, 1.5, 1.5, 'FD');
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(7.3);
+    doc.setTextColor(0, 70, 173);
+    doc.text('DOCUMENT CONTROL & PAYMENT SUMMARY:', 18, ctrlY + 4.8);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(7.0);
+    doc.setTextColor(15, 23, 42);
+    doc.text('Loan Principal: ' + fmtRs(c.P) + '  |  Monthly EMI (10th): ' + fmtRs(c.emi) + '  |  Life & Health Insurance Charge (Pay Before Loan): ' + fmtRs(c.insFee), 18, ctrlY + 9.8);
+
+    var sy = ctrlY + 15.5;
     if(sy > 260){ doc.addPage(); sy = 32; }
     doc.setDrawColor(148, 163, 184);
     doc.roundedRect(14, sy, 182, 16, 1.5, 1.5, 'D');
@@ -1271,7 +1296,6 @@ html.dark .tc-box h4{color:#60a5fa}
       doc.text('[All 4 Consents Checked & Verified]', 171, sy + 9.2, {align: 'center'});
     }
 
-    /* Section 4: Properly Aligned Monthly Repayment Schedule (10th of Every Month) */
     doc.addPage();
     var y4 = drawSectionTitle(doc, 32, 'SECTION 4: MONTHLY INSTALLMENT CHART (10TH OF EVERY MONTH – ' + c.N + ' EMIs)');
 
@@ -1286,6 +1310,16 @@ html.dark .tc-box h4{color:#60a5fa}
         fmtRs(row.closeBal)
       ];
     });
+
+    bodyRows.push([
+      'TOTAL',
+      c.N + ' EMIs',
+      '-',
+      fmtRs(c.totalPay),
+      fmtRs(c.P),
+      fmtRs(c.totalInt),
+      fmtRs(0)
+    ]);
 
     doc.autoTable({
       startY: y4,
@@ -1303,12 +1337,26 @@ html.dark .tc-box h4{color:#60a5fa}
         4: {halign: 'right', cellWidth: 27},
         5: {halign: 'right', cellWidth: 27},
         6: {halign: 'right', cellWidth: 30}
+      },
+      didParseCell: function(hookData){
+        if(hookData.row.index === bodyRows.length - 1){
+          hookData.cell.styles.fontStyle = 'bold';
+          hookData.cell.styles.fillColor = [238, 244, 251];
+          hookData.cell.styles.textColor = [0, 70, 173];
+        }
       }
     });
 
     var totalPages = doc.internal.getNumberOfPages();
     for(var p = 1; p <= totalPages; p++){
       doc.setPage(p);
+      doc.saveGraphicsState();
+      doc.setGState(new doc.GState({opacity: 0.05}));
+      doc.setTextColor(0, 70, 173);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(26);
+      doc.text('TATA CAPITAL LIMITED', 105, 155, {align: 'center', angle: 32});
+      doc.restoreGraphicsState();
       drawCorporateHeaderFooter(doc, p, totalPages, rec.appNo);
     }
 
@@ -1317,15 +1365,14 @@ html.dark .tc-box h4{color:#60a5fa}
     return {fileName: fileName, blob: blob};
   }
 
-  /* Native Share Sheet for Mobile (Sends Actual PDF File + Text Together to WhatsApp) */
   async function sharePdfWithWhatsApp(rec, waUrl){
     if(latestPdfBlob && navigator.canShare && navigator.share){
       try{
         var pdfFile = new File([latestPdfBlob], latestPdfName, {type: 'application/pdf'});
         if(navigator.canShare({files: [pdfFile]})){
           await navigator.share({
-            title: 'Tata Capital Loan Application – ' + rec.appNo,
-            text: 'Tata Capital Loan Application (' + rec.appNo + ') – ' + rec.fullName + ' | Amount: ' + fmtINR(rec.calc.P) + ' | Send to WhatsApp: 8351926350',
+            title: 'Tata Capital Limited Loan Application – ' + rec.appNo,
+            text: 'Tata Capital Limited Loan Application (' + rec.appNo + ') – ' + rec.fullName + ' | Amount: ' + fmtINR(rec.calc.P) + ' | WhatsApp: 8351926350',
             files: [pdfFile]
           });
           return true;
@@ -1336,7 +1383,6 @@ html.dark .tc-box h4{color:#60a5fa}
     return false;
   }
 
-  /* Submit -> Lock Everything + Download PDF + Open Share / WhatsApp */
   byId('submitFinalBtn').addEventListener('click', function(){
     var c = computeLoan();
     if(!byId('optInsurance').value){
@@ -1344,7 +1390,7 @@ html.dark .tc-box h4{color:#60a5fa}
       byId('optInsurance').focus();
       return;
     }
-    if(c.insOpted && (!byId('nomineeName').value.trim() || !byId('nomineeRel').value.trim())){
+    if(!byId('nomineeName').value.trim() || !byId('nomineeRel').value.trim()){
       alert('Please enter Family Nominee Name and Relation.');
       byId('nomineeName').focus();
       return;
@@ -1379,7 +1425,7 @@ html.dark .tc-box h4{color:#60a5fa}
       city: byId('city').value.trim(),
       state: byId('state').value.trim(),
       pincode: byId('pincode').value.trim(),
-      residenceType: byId('residenceType').value,
+      residenceType: byId('residenceType').value || '-',
       empType: byId('empType').value,
       companyName: byId('companyName').value.trim(),
       monthlyIncome: byId('monthlyIncome').value,
@@ -1387,6 +1433,8 @@ html.dark .tc-box h4{color:#60a5fa}
       accType: byId('accType').value,
       accountNo: byId('accountNo').value.trim(),
       ifsc: byId('ifsc').value.trim().toUpperCase(),
+      refName: byId('refName').value.trim() || '-',
+      refMobile: byId('refMobile').value.trim() || '-',
       calc: c
     };
     lockedRecord = rec;
@@ -1413,21 +1461,26 @@ html.dark .tc-box h4{color:#60a5fa}
       ['Loan Amount & Tenure', fmtINR(c.P) + '  |  ' + c.N + ' Months @ 6.99% Fixed'],
       ['Monthly EMI (10th)', fmtINR(c.emi)],
       ['First EMI → Last EMI', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
-      ['Insurance Cover & Fee', c.insOpted ? (fmtINR(c.insCover) + ' Cover | Fee: ' + fmtINR(c.insFee) + ' (Separate)') : 'Opted Out (₹0)'],
-      ['Family Nominee', c.insOpted ? (rec.nomineeName + ' (' + rec.nomineeRel + ')') : '-'],
-      ['Bank A/C & IFSC', rec.bankName + ' (' + rec.accountNo + ' | ' + rec.ifsc + ')']
+      ['Insurance Cover & Fee', fmtINR(c.insCover) + ' Cover | Charge (Pay Before Loan): ' + fmtINR(c.insFee)],
+      ['Family Nominee', rec.nomineeName + ' (' + rec.nomineeRel + ')'],
+      ['Bank A/C & IFSC', rec.bankName + ' (' + rec.accountNo + ' | ' + rec.ifsc + ')'],
+      ['Reference Contact', rec.refName + (rec.refMobile !== '-' ? (' (+91 ' + rec.refMobile + ')') : '')]
     ].map(function(r){ return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
 
     var waText =
-      '*LOAN APPLICATION ACKNOWLEDGEMENT (KFS)*\n' +
-      'Ack No: *' + rec.appNo + '* | Date: ' + c.dates.todayStr + '\n' +
-      'Applicant: *' + rec.fullName + '* (+91 ' + rec.mobile + ')\n' +
-      'Loan: *' + fmtINR(c.P) + '* | Tenure: *' + c.N + ' Months* @ *' + c.annualR + '% Fixed Reducing*\n' +
+      '*TATA CAPITAL LIMITED – LOAN APPLICATION*\n' +
+      'Ack No: *' + rec.appNo + '* | Date: ' + c.dates.todayStr + ' | Place: ' + rec.signPlace + '\n' +
+      'Applicant: *' + rec.fullName + '* (' + rec.gender + ', DOB: ' + rec.dob + ')\n' +
+      'Mobile: +91 ' + rec.mobile + ' | PAN: ' + rec.pan + '\n' +
+      'Loan Type: ' + rec.loanProduct + ' | Purpose: ' + rec.loanPurpose + '\n' +
+      'Loan Amount: *' + fmtINR(c.P) + '* | Tenure: *' + c.N + ' Months* @ *' + c.annualR + '% Fixed Reducing*\n' +
       'Monthly EMI (10th): *' + fmtINR(c.emi) + '*\n' +
       'First EMI Date: *' + c.dates.firstDueStr + '* | Last EMI Date: *' + c.dates.lastDueStr + '*\n' +
-      'Life & Health Insurance Cover: ' + fmtINR(c.insCover) + ' Cover | Separate Fee: *' + fmtINR(c.insFee) + '* (Pay Before Loan)\n' +
+      'Life & Health Insurance Cover: *' + fmtINR(c.insCover) + '* | Charge (Pay Before Loan): *' + fmtINR(c.insFee) + '*\n' +
+      'Nominee: ' + rec.nomineeName + ' (' + rec.nomineeRel + ')\n' +
       'Bank: ' + rec.bankName + ' (' + rec.accountNo + ' | ' + rec.ifsc + ')\n' +
-      '_(Attaching KFS & Acknowledgement PDF: ' + latestPdfName + ')_';
+      'Reference: ' + rec.refName + (rec.refMobile !== '-' ? (' (+91 ' + rec.refMobile + ')') : '') + '\n' +
+      '_(Attaching Complete PDF: ' + latestPdfName + ')_';
 
     var waUrl = 'https://wa.me/' + ADMIN_WA + '?text=' + encodeURIComponent(waText);
     byId('waTextBtn').href = waUrl;
@@ -1439,6 +1492,10 @@ html.dark .tc-box h4{color:#60a5fa}
 
   byId('sharePdfDirectBtn').addEventListener('click', function(){
     if(lockedRecord) sharePdfWithWhatsApp(lockedRecord, lockedRecord.waUrl);
+  });
+
+  byId('printSummaryBtn').addEventListener('click', function(){
+    window.print();
   });
 
   byId('reDownloadPdfBtn').addEventListener('click', function(){
