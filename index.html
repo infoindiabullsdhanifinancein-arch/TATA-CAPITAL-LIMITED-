@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tata Capital Loan Facilitation Desk – Digital Loan Application &amp; Key Fact Statement</title>
+<style>
+:root{
+  --bg:#f1f5f9;
+  --card:#ffffff;
+  --tx:#0f172a;
+  --mu:#475569;
+  --bd:#d6dee8;
+  --bl:#0046ad;
+  --bl-dark:#002663;
+  --yl:#c7d400;
+  --sh:#eef4fb;
+  --gr:#128c4a;
+  --inp:#ffffff;
+  --sub:#f8fafc;
+}
+html.dark{
+  --bg:#0b1120;
+  --card:#111827;
+  --tx:#f1f5f9;
+  --mu:#94a3b8;
+  --bd:#263244;
+  --bl:#2563eb;
+  --bl-dark:#1e3a8a;
+  --yl:#c7d400;
+  --sh:#172554;
+  --gr:#16a34a;
+  --inp:#1e293b;
+  --sub:#162033;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+
+/* Top Bar & Header */
+.tb{background:#002663;color:#fff;text-align:center;font-size:.75rem;padding:6px 10px;letter-spacing:.02em}
+.tb a{color:#fff;font-weight:700;text-decoration:none}
+.lgs{padding:2px 6px;font-size:.74rem;border-radius:4px;background:#fff;color:#0f172a;border:0}
+
+.hd{background:var(--bl);color:#fff;position:sticky;top:0;z-index:25;box-shadow:0 3px 12px rgba(0,0,0,.18)}
+.hd-in{max-width:560px;margin:0 auto;padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{display:flex;flex-direction:column;text-decoration:none}
+.brand-name{font-family:"Arial Black","Segoe UI",sans-serif;font-weight:900;font-size:1.12rem;letter-spacing:.03em;color:#fff;line-height:1.05}
+.brand-name span{font-weight:600}
+.brand-sub{font-size:.63rem;color:rgba(255,255,255,.88);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+.brand-line{width:100%;height:3.5px;background:var(--yl);margin-top:3px}
+.hd-right{display:flex;align-items:center;gap:7px}
+.dm-btn{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:5px 10px;font-size:.72rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.ic-btn{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;border:0;font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+
+/* 3-Dot Menu & Modals */
+.menu-pop{position:fixed;top:92px;right:14px;z-index:50;width:270px;background:var(--card);border:1px solid var(--bd);border-radius:10px;box-shadow:0 14px 32px rgba(0,0,0,.24);display:none;overflow:hidden}
+.menu-pop.open{display:block}
+.menu-pop button{width:100%;background:none;border:0;border-bottom:1px solid var(--bd);padding:12px 14px;text-align:left;font:600 .82rem/1.3 inherit;color:var(--tx);display:flex;justify-content:space-between;cursor:pointer}
+.menu-pop button:last-child{border-bottom:0}
+.menu-pop button:hover{background:var(--sh)}
+
+.modal-bg{position:fixed;inset:0;z-index:60;background:rgba(10,18,32,.66);display:none;align-items:center;justify-content:center;padding:14px}
+.modal-bg.open{display:flex}
+.modal-box{width:100%;max-width:520px;max-height:85vh;overflow:auto;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:18px 16px}
+.modal-hd{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--bl);padding-bottom:8px;margin-bottom:12px}
+.modal-hd h3{margin:0;font-size:.98rem;color:var(--bl)}
+html.dark .modal-hd h3{color:#60a5fa}
+.modal-x{background:var(--sub);border:1px solid var(--bd);color:var(--tx);border-radius:6px;padding:4px 10px;font-weight:700;cursor:pointer}
+
+/* Container & Step Progress */
+.wrap{max-width:560px;margin:0 auto;padding:12px 14px 48px}
+.prog-wrap{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:12px;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+.prog-top{display:flex;justify-content:space-between;font-size:.74rem;font-weight:700;color:var(--bl);margin-bottom:6px}
+html.dark .prog-top{color:#60a5fa}
+.prog-bar{height:6px;background:var(--bd);border-radius:99px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--bl),#0ea5e9);width:20%;transition:width .25s ease}
+
+.step{display:none}
+.step.active{display:block;animation:fadeSlide .2s ease}
+@keyframes fadeSlide{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+.hero-banner{
+  border-radius:12px;padding:20px 18px 46px;color:#fff;position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 28%, rgba(199,212,0,.9) 0 16px, transparent 17px),
+    linear-gradient(135deg, transparent 64%, var(--yl) 64.2% 69%, transparent 69.2%),
+    linear-gradient(125deg, #169be0 0%, #0b6ec7 55%, #0046ad 100%);
+}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.18);padding:3px 9px;border-radius:4px;font-size:.68rem;font-weight:700;letter-spacing:.04em;margin-bottom:6px}
+.hero-banner h1{margin:0 0 8px;font-size:1.38rem;font-weight:700;letter-spacing:.01em}
+.hero-banner ul{margin:0;padding-left:18px;font-size:.84rem;line-height:1.65}
+
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px 16px;box-shadow:0 8px 24px rgba(15,23,42,.06);margin-bottom:12px}
+.card-overlap{margin:-32px 6px 12px;position:relative;z-index:2}
+.card h2{margin:0 0 4px;font-size:1.12rem;font-weight:700;color:var(--tx)}
+.sub-txt{margin:0 0 14px;font-size:.8rem;color:var(--mu)}
+
+.lbl{display:block;font-size:.78rem;font-weight:600;color:var(--mu);margin:12px 0 5px}
+.lbl b{color:#dc2626}
+.inp-grp{display:flex;align-items:center;border:1.5px solid var(--bd);border-radius:8px;background:var(--inp);overflow:hidden}
+.inp-grp:focus-within{border-color:var(--bl)}
+.pre,.suf{padding:10px 12px;background:var(--sub);color:var(--mu);font-weight:700;font-size:.9rem}
+.pre{border-right:1px solid var(--bd)}
+.suf{border-left:1px solid var(--bd)}
+.inp-grp input{flex:1;border:0;outline:none;padding:10px 12px;font-size:1rem;font-weight:700;color:var(--tx);background:var(--inp)}
+.inp-std,select.inp-std{width:100%;padding:10px 11px;border:1.5px solid var(--bd);border-radius:8px;font:inherit;color:var(--tx);background:var(--inp);outline:none}
+.inp-std:focus,select.inp-std:focus{border-color:var(--bl)}
+input[type=file].inp-std{padding:8px;border-style:dashed;font-size:.82rem}
+
+/* Fixed / Locked Rate Pill */
+.locked-rate-box{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:11px 13px;border:1.5px solid var(--bl);border-radius:8px;
+  background:var(--sh);color:var(--bl);font-weight:700;font-size:.92rem;
+}
+html.dark .locked-rate-box{color:#93c5fd}
+.lock-badge{background:var(--bl);color:#fff;font-size:.66rem;padding:3px 8px;border-radius:20px;letter-spacing:.03em}
+
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.f1{grid-column:1/-1}
+
+.ym-box{display:flex;gap:8px}
+.ym-box .inp-grp{flex:1}
+.ym-tog{display:inline-flex;border:1.5px solid var(--bl);border-radius:8px;overflow:hidden}
+.ym-tog button{border:0;padding:10px 14px;font-weight:700;font-size:.82rem;background:var(--card);color:var(--bl);cursor:pointer}
+html.dark .ym-tog button{color:#93c5fd}
+.ym-tog button.on{background:var(--bl);color:#fff!important}
+
+.emi-box{margin-top:16px;background:var(--sub);border:1px solid var(--bd);border-radius:10px;padding:14px 12px;text-align:center}
+.emi-box small{display:block;color:var(--mu);font-size:.78rem}
+.emi-box b{display:block;font-size:1.65rem;color:var(--bl);margin:2px 0}
+html.dark .emi-box b{color:#60a5fa}
+.emi-meta{display:flex;justify-content:space-between;font-size:.76rem;color:var(--mu);margin-top:10px;padding-top:8px;border-top:1px dashed var(--bd)}
+
+/* RBI KFS Panel */
+.kfs-panel{background:var(--sh);border:1.5px solid var(--bl);border-radius:10px;padding:12px;margin:12px 0}
+.kfs-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.kfs-hd h4{margin:0;font-size:.82rem;color:var(--bl);text-transform:uppercase;letter-spacing:.03em}
+html.dark .kfs-hd h4{color:#93c5fd}
+.kfs-tag{background:var(--bl);color:#fff;font-size:.65rem;font-weight:700;padding:2px 7px;border-radius:4px}
+
+.kv-tbl{width:100%;border-collapse:collapse;font-size:.78rem;background:var(--card)}
+.kv-tbl td,.kv-tbl th{border:1px solid var(--bd);padding:7px 8px;text-align:left}
+.kv-tbl th{background:var(--bl);color:#fff;font-size:.75rem}
+.kv-tbl td:first-child{color:var(--mu);font-weight:600;width:48%}
+.kv-tbl td:last-child{font-weight:700;color:var(--tx)}
+
+.radio-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.radio-row label{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;color:var(--tx);cursor:pointer}
+.pv img{height:62px;border:1px solid var(--bd);border-radius:6px;margin:6px 6px 0 0}
+
+.tc-box{border:1px solid var(--bd);border-radius:8px;background:var(--sub);padding:12px;max-height:260px;overflow:auto;font-size:.76rem;line-height:1.55;color:var(--tx);margin:10px 0}
+.tc-box h4{margin:10px 0 4px;font-size:.8rem;color:var(--bl);text-transform:uppercase}
+.tc-box h4:first-child{margin-top:0}
+html.dark .tc-box h4{color:#60a5fa}
+.tc-box ul,.tc-box ol{margin:4px 0;padding-left:18px}
+.tc-box li{margin-bottom:4px}
+
+.btn-next{display:block;width:100%;padding:14px;border:0;border-radius:8px;background:var(--bl);color:#fff;font:700 .96rem/1.2 inherit;text-align:center;text-decoration:none;cursor:pointer;margin-top:14px}
+.btn-wa{background:var(--gr)}
+.btn-back{display:block;width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--mu);font:700 .86rem/1.2 inherit;text-align:center;cursor:pointer;margin-top:8px}
+
+.chart-scroll{max-height:240px;overflow:auto;border:1px solid var(--bd);border-radius:8px;margin-top:10px}
+.chart-tbl{width:100%;border-collapse:collapse;font-size:.73rem}
+.chart-tbl th,.chart-tbl td{border-bottom:1px solid var(--bd);padding:6px 7px;text-align:right;white-space:nowrap}
+.chart-tbl th:first-child,.chart-tbl td:first-child,.chart-tbl th:nth-child(2),.chart-tbl td:nth-child(2){text-align:center}
+.chart-tbl th{background:var(--bl);color:#fff;position:sticky;top:0}
+
+.notice-ok{background:#ecfdf5;border:1px solid #86efac;border-left:4px solid var(--gr);padding:12px;border-radius:8px;font-size:.8rem;color:#065f46;margin:10px 0}
+
+.fo{background:var(--card);border-top:2px solid var(--bl);padding:16px 14px 28px;margin-top:18px;font-size:.73rem;color:var(--mu);line-height:1.55}
+.fo strong{color:var(--tx)}
+
+#gt{display:none}.goog-te-banner-frame,.skiptranslate iframe{display:none!important}body{top:0!important;position:static!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}#goog-gt-tt{display:none!important}
+</style>
+</head>
+<body>
+<div id="gt"></div>
+
+<!-- Top Bar -->
+<div class="tb">
+  📞 Application Support Desk: <a href="tel:+918351926350">8351926350</a> &nbsp;|&nbsp;
+  <a href="https://wa.me/918351926350" target="_blank" rel="noopener">WhatsApp</a> &nbsp;|&nbsp;
+  🌐 <select class="lgs" id="langSel" aria-label="Language"></select>
+</div>
+
+<!-- Corporate Sticky Header -->
+<header class="hd">
+  <div class="hd-in">
+    <a href="#top" class="brand" id="logoBtn">
+      <div class="brand-name">TATA <span>CAPITAL</span></div>
+      <div class="brand-sub">Authorized Loan Facilitation &amp; Lead Desk</div>
+      <div class="brand-line"></div>
+    </a>
+    <div class="hd-right">
+      <button type="button" class="dm-btn" id="dmBtn">🌙 Dark</button>
+      <button type="button" class="ic-btn" id="contactBtn" title="Desk &amp; Partner Disclosure">📞</button>
+      <button type="button" class="ic-btn" id="menuBtn" title="Menu">⋮</button>
+    </div>
+  </div>
+</header>
+
+<!-- 3-Dot Menu -->
+<div class="menu-pop" id="menuPop">
+  <button type="button" data-modal="contactModal"><span>🏢 Desk &amp; Lender Disclosure</span><span>→</span></button>
+  <button type="button" data-modal="privacyModal"><span>🔒 Privacy &amp; Data Consent Policy</span><span>→</span></button>
+  <button type="button" data-modal="termsModal"><span>📜 Key Fact Statement &amp; Terms</span><span>→</span></button>
+</div>
+
+<!-- Modals -->
+<div class="modal-bg" id="contactModal">
+  <div class="modal-box">
+    <div class="modal-hd">
+      <h3>Desk &amp; Lender Disclosure</h3>
+      <button type="button" class="modal-x" data-close="contactModal">✕</button>
+    </div>
+    <table class="kv-tbl">
+      <tr><td>Facilitation Desk</td><td>Authorized Loan Facilitation &amp; Application Assistance Desk</td></tr>
+      <tr><td>Desk Support / WhatsApp</td><td>8351926350</td></tr>
+      <tr><td>Lending Partner</td><td>Tata Capital Limited (Regulated NBFC – CIN: U65990MH1991PLC060670)</td></tr>
+      <tr><td>Lender Registered Office</td><td>11th Floor, Tower A, Peninsula Business Park, Ganpatrao Kadam Marg, Lower Parel, Mumbai – 400013, Maharashtra, India</td></tr>
+      <tr><td>Lender Official Care</td><td>1860 267 6060 | customercare@tatacapital.com | www.tatacapital.com</td></tr>
+    </table>
+    <div class="g2" style="margin-top:10px">
+      <a href="tel:+918351926350" class="btn-next">📞 Call Desk 8351926350</a>
+      <a href="https://wa.me/918351926350" target="_blank" rel="noopener" class="btn-next btn-wa">💬 WhatsApp Desk</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="privacyModal">
+  <div class="modal-box">
+    <div class="modal-hd">
+      <h3>Privacy &amp; Data Protection Policy</h3>
+      <button type="button" class="modal-x" data-close="privacyModal">✕</button>
+    </div>
+    <div class="tc-box" style="max-height:none">
+      <h4>Data Collection &amp; Purpose</h4>
+      <p style="margin:4px 0">Your personal, KYC (PAN/Aadhaar), employment, and bank details are collected solely for evaluating your loan eligibility, generating your Key Fact Statement (KFS) acknowledgement, and forwarding your application to the lending desk for processing.</p>
+      <h4>Customer Rights &amp; Security</h4>
+      <ul>
+        <li>Your data is not sold to unrelated third-party marketers.</li>
+        <li>Aadhaar numbers are masked/redacted in downloadable summary documents to protect your privacy.</li>
+        <li>You may request data deletion or application withdrawal anytime by contacting the facilitation desk at <strong>8351926350</strong>.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="termsModal">
+  <div class="modal-box">
+    <div class="modal-hd">
+      <h3>RBI-Aligned Key Fact Statement &amp; Terms</h3>
+      <button type="button" class="modal-x" data-close="termsModal">✕</button>
+    </div>
+    <div class="tc-box" style="max-height:none">
+      <h4>1. Key Fact Statement (KFS) Transparency</h4>
+      <ul>
+        <li><strong>Interest Rate:</strong> 6.99% p.a. (Fixed Reducing Yearly Balance).</li>
+        <li><strong>Processing Fee:</strong> ₹0 (Zero Processing Fee under current promotional offer).</li>
+        <li><strong>Optional Credit Shield Insurance:</strong> Strictly optional; kept separate from sanctioned loan principal and never mandatory for loan approval.</li>
+        <li><strong>Penal Charges:</strong> Late payment penal charges apply only on overdue EMI amounts as per lender policy, with no compounding of penal charges.</li>
+      </ul>
+      <h4>2. Sanction &amp; Repayment Terms</h4>
+      <ol>
+        <li>Final loan sanction, APR, and disbursement are subject to credit appraisal and KYC/income verification by the lending institution.</li>
+        <li>Monthly EMI auto-debit through NACH / e-Mandate falls due on the <strong>10th of every month</strong> starting from the month following disbursement.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- Progress Indicator -->
+  <div class="prog-wrap">
+    <div class="prog-top">
+      <span id="progLabel">Step 1 of 5 • Loan Quote &amp; Tenure</span>
+      <span id="appNoBadge">Ack No: TCL-2026-000000</span>
+    </div>
+    <div class="prog-bar"><div class="prog-fill" id="progFill"></div></div>
+  </div>
+
+  <!-- =========================================================
+       STEP 1: LOAN AMOUNT & TENURE (CLEAN QUOTE, FIXED RATE)
+       ========================================================= -->
+  <section class="step active" id="step1">
+    <div class="hero-banner">
+      <div class="hero-tag">DIGITAL LOAN APPLICATION • RBI KFS COMPLIANT</div>
+      <h1>Personal Loan</h1>
+      <ul>
+        <li>Loan Amount: ₹10,000 up to ₹35,00,000*</li>
+        <li>Interest Rate: 6.99% p.a. (Reducing Yearly Balance)</li>
+        <li>100% Transparent Key Fact Statement &amp; Direct Bank Transfer*</li>
+      </ul>
+    </div>
+
+    <div class="card card-overlap">
+      <h2>Step 1: Select Loan Amount &amp; Tenure</h2>
+      <p class="sub-txt">Apni loan rashi aur tenure chunein, phir Next par click karein.</p>
+
+      <label class="lbl" for="loanProduct">Loan Facility Type <b>*</b></label>
+      <select class="inp-std" id="loanProduct">
+        <option value="Personal Loan">Personal Loan</option>
+        <option value="Business Loan">Business Loan</option>
+        <option value="Home Loan">Home Loan</option>
+        <option value="Loan Against Property">Loan Against Property</option>
+        <option value="Vehicle Loan">Vehicle Loan</option>
+      </select>
+
+      <label class="lbl" for="amtInput">Requested Loan Amount (₹) <b>*</b></label>
+      <div class="inp-grp">
+        <span class="pre">₹</span>
+        <input type="text" id="amtInput" value="1,00,000" inputmode="numeric">
+      </div>
+
+      <label class="lbl" for="tenInput">Repayment Tenure <b>*</b></label>
+      <div class="ym-box">
+        <div class="inp-grp">
+          <input type="number" id="tenInput" value="2" min="1" max="240">
+        </div>
+        <div class="ym-tog">
+          <button type="button" class="on" id="btnYr">Yr</button>
+          <button type="button" id="btnMo">Mo</button>
+        </div>
+      </div>
+
+      <label class="lbl">Interest Rate (Fixed Reducing Balance – Non-Editable)</label>
+      <div class="locked-rate-box">
+        <span>6.99% p.a. (Reducing Yearly)</span>
+        <span class="lock-badge">🔒 FIXED RATE</span>
+      </div>
+
+      <div class="emi-box">
+        <small>Estimated Monthly EMI (10th of Every Month)</small>
+        <b id="emiOut">₹4,477</b>
+        <div class="emi-meta">
+          <span>Total Interest: <strong id="intOut">₹7,443</strong></span>
+          <span>Total Payable: <strong id="totOut">₹1,07,443</strong></span>
+        </div>
+      </div>
+
+      <button type="button" class="btn-next" id="nextToStep2">Next: Applicant KYC Details →</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STEP 2: PERSONAL & KYC DETAILS
+       ========================================================= -->
+  <section class="step" id="step2">
+    <div class="card">
+      <h2>Step 2: Applicant Personal &amp; KYC Details</h2>
+      <p class="sub-txt">Apni personal aur address details PAN/Aadhaar ke anusaar darj karein.</p>
+
+      <div class="g2">
+        <div class="f1">
+          <label class="lbl" for="fullName">Full Name (As per PAN Card) <b>*</b></label>
+          <input class="inp-std" type="text" id="fullName" placeholder="Enter Full Name" required>
+        </div>
+        <div>
+          <label class="lbl" for="fatherName">Father's / Spouse's Name <b>*</b></label>
+          <input class="inp-std" type="text" id="fatherName" placeholder="Father / Spouse Name" required>
+        </div>
+        <div>
+          <label class="lbl" for="dob">Date of Birth <b>*</b></label>
+          <input class="inp-std" type="date" id="dob" required>
+        </div>
+        <div class="f1">
+          <label class="lbl">Gender <b>*</b></label>
+          <div class="radio-row">
+            <label><input type="radio" name="gender" value="Male" checked> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+          </div>
+        </div>
+        <div>
+          <label class="lbl" for="mobile">Mobile Number (WhatsApp) <b>*</b></label>
+          <input class="inp-std" type="tel" id="mobile" maxlength="10" inputmode="numeric" placeholder="10-digit Mobile No." required>
+        </div>
+        <div>
+          <label class="lbl" for="email">Email Address</label>
+          <input class="inp-std" type="email" id="email" placeholder="name@example.com">
+        </div>
+        <div>
+          <label class="lbl" for="pan">PAN Card Number <b>*</b></label>
+          <input class="inp-std" type="text" id="pan" maxlength="10" style="text-transform:uppercase" placeholder="ABCDE1234F" required>
+        </div>
+        <div>
+          <label class="lbl" for="aadhaar">Aadhaar Card Number <b>*</b></label>
+          <input class="inp-std" type="tel" id="aadhaar" maxlength="12" inputmode="numeric" placeholder="12-digit Aadhaar No." required>
+        </div>
+        <div class="f1">
+          <label class="lbl" for="address">Current Residential Address <b>*</b></label>
+          <input class="inp-std" type="text" id="address" placeholder="House / Flat No., Street, Area" required>
+        </div>
+        <div>
+          <label class="lbl" for="city">City / District <b>*</b></label>
+          <input class="inp-std" type="text" id="city" placeholder="City" required>
+        </div>
+        <div>
+          <label class="lbl" for="state">State <b>*</b></label>
+          <input class="inp-std" type="text" id="state" placeholder="State" required>
+        </div>
+        <div>
+          <label class="lbl" for="pincode">PIN Code <b>*</b></label>
+          <input class="inp-std" type="tel" id="pincode" maxlength="6" inputmode="numeric" placeholder="6-digit PIN" required>
+        </div>
+        <div>
+          <label class="lbl" for="residenceType">Residence Type</label>
+          <select class="inp-std" id="residenceType">
+            <option value="Self / Family Owned">Self / Family Owned</option>
+            <option value="Rented">Rented</option>
+            <option value="Company Provided">Company Provided</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="button" class="btn-next" id="nextToStep3">Next: Employment &amp; Bank Account →</button>
+      <button type="button" class="btn-back" id="backToStep1">← Back to Loan Amount</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STEP 3: EMPLOYMENT, BANK ACCOUNT & KYC UPLOADS
+       ========================================================= -->
+  <section class="step" id="step3">
+    <div class="card">
+      <h2>Step 3: Employment, Bank &amp; KYC Documents</h2>
+      <p class="sub-txt">Loan disbursement aur NACH e-Mandate ke liye bank aur document details darj karein.</p>
+
+      <div class="g2">
+        <div>
+          <label class="lbl" for="empType">Employment Type <b>*</b></label>
+          <select class="inp-std" id="empType">
+            <option value="Salaried">Salaried</option>
+            <option value="Self-Employed Business">Self-Employed Business</option>
+            <option value="Self-Employed Professional">Self-Employed Professional</option>
+          </select>
+        </div>
+        <div>
+          <label class="lbl" for="companyName">Company / Business Name <b>*</b></label>
+          <input class="inp-std" type="text" id="companyName" placeholder="Employer / Firm Name" required>
+        </div>
+        <div>
+          <label class="lbl" for="monthlyIncome">Net Monthly Income (₹) <b>*</b></label>
+          <input class="inp-std" type="number" id="monthlyIncome" placeholder="e.g. 35000" required>
+        </div>
+        <div>
+          <label class="lbl" for="loanPurpose">Purpose of Loan <b>*</b></label>
+          <input class="inp-std" type="text" id="loanPurpose" value="Personal / Household Expenses" required>
+        </div>
+        <div>
+          <label class="lbl" for="bankName">Bank Name <b>*</b></label>
+          <input class="inp-std" type="text" id="bankName" placeholder="e.g. SBI, HDFC, ICICI" required>
+        </div>
+        <div>
+          <label class="lbl" for="accType">Account Type <b>*</b></label>
+          <select class="inp-std" id="accType">
+            <option value="Savings Account">Savings Account</option>
+            <option value="Current Account">Current Account</option>
+            <option value="Salary Account">Salary Account</option>
+          </select>
+        </div>
+        <div>
+          <label class="lbl" for="accountNo">Bank Account Number <b>*</b></label>
+          <input class="inp-std" type="tel" id="accountNo" inputmode="numeric" placeholder="Account Number" required>
+        </div>
+        <div>
+          <label class="lbl" for="ifsc">IFSC Code <b>*</b></label>
+          <input class="inp-std" type="text" id="ifsc" maxlength="11" style="text-transform:uppercase" placeholder="e.g. SBIN0001234" required>
+        </div>
+
+        <div>
+          <label class="lbl" for="photoFile">Passport Size Photo (Acknowledgement PDF mein)</label>
+          <input class="inp-std" type="file" id="photoFile" accept="image/*">
+          <div class="pv" id="pvPhoto"></div>
+        </div>
+        <div>
+          <label class="lbl" for="signFile">Applicant Signature (Acknowledgement PDF mein)</label>
+          <input class="inp-std" type="file" id="signFile" accept="image/*">
+          <div class="pv" id="pvSign"></div>
+        </div>
+        <div>
+          <label class="lbl" for="panFile">PAN Card Copy</label>
+          <input class="inp-std" type="file" id="panFile" accept="image/*,.pdf">
+          <div class="pv" id="pvPan"></div>
+        </div>
+        <div>
+          <label class="lbl" for="aadhaarFile">Aadhaar Card (Front &amp; Back)</label>
+          <input class="inp-std" type="file" id="aadhaarFile" accept="image/*,.pdf" multiple>
+          <div class="pv" id="pvAadhaar"></div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-next" id="nextToStep4">Next: Key Fact Statement &amp; Consent →</button>
+      <button type="button" class="btn-back" id="backToStep2">← Back to Personal Details</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STEP 4: RBI-ALIGNED KEY FACT STATEMENT (KFS), OPTIONAL CREDIT SHIELD & SCHEDULE
+       ========================================================= -->
+  <section class="step" id="step4">
+    <div class="card">
+      <h2>Step 4: Key Fact Statement (KFS) &amp; Consent</h2>
+      <p class="sub-txt">Sanction se pehle apne loan ka Key Fact Statement, optional credit shield, aur 10th EMI schedule check karein.</p>
+
+      <div class="kfs-panel">
+        <div class="kfs-hd">
+          <h4>Key Fact Statement (KFS Summary)</h4>
+          <span class="kfs-tag">RBI DIGITAL LENDING STANDARD</span>
+        </div>
+        <table class="kv-tbl" id="step4KfsTbl"></table>
+      </div>
+
+      <div class="g2">
+        <div class="f1">
+          <label class="lbl" for="optInsurance">Optional Credit Shield Insurance (Not Mandatory) <b>*</b></label>
+          <select class="inp-std" id="optInsurance">
+            <option value="Opt-In: Optional Group Credit Shield Cover">Opt-In: Optional Group Credit Shield Cover (Separate Premium)</option>
+            <option value="Opt-Out: No Insurance Required (Loan Only)">Opt-Out: No Insurance Required (Loan Only)</option>
+          </select>
+        </div>
+        <div>
+          <label class="lbl" for="nomineeName">Nominee Name (If Insurance Opted)</label>
+          <input class="inp-std" type="text" id="nomineeName" placeholder="Family Member Name">
+        </div>
+        <div>
+          <label class="lbl" for="nomineeRel">Nominee Relation</label>
+          <input class="inp-std" type="text" id="nomineeRel" placeholder="e.g. Spouse, Mother, Brother">
+        </div>
+      </div>
+
+      <!-- Monthly Installment Chart (10th of Every Month) -->
+      <div style="margin-top:14px">
+        <div style="font-weight:700;font-size:.82rem;color:var(--bl)">📊 Monthly Repayment Schedule (10th of Every Month)</div>
+        <div class="chart-scroll">
+          <table class="chart-tbl">
+            <thead>
+              <tr>
+                <th>EMI #</th>
+                <th>Due Date (10th)</th>
+                <th>EMI Amount</th>
+                <th>Principal</th>
+                <th>Interest</th>
+                <th>Closing Bal.</th>
+              </tr>
+            </thead>
+            <tbody id="step4ChartBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Transparent Disclosures, Privacy & Terms -->
+      <div style="margin-top:14px">
+        <div style="font-weight:700;font-size:.82rem;color:var(--bl)">📜 Key Fact Disclosures, Privacy &amp; Applicant Consent</div>
+        <div class="tc-box">
+          <h4>1. Key Fact Statement (KFS) &amp; Fee Transparency</h4>
+          <ul>
+            <li><strong>Interest Rate &amp; APR:</strong> Fixed 6.99% p.a. (Reducing Yearly Balance) with ₹0 processing fee under the current offer.</li>
+            <li><strong>Optional Credit Shield Insurance:</strong> Credit Shield / Life &amp; Health protection cover is strictly optional and is never compulsory for loan sanction. Where opted, the applicable separate cover slab (₹10L to ₹40L+ based on loan slab) and fee are disclosed upfront and kept separate from loan principal.</li>
+            <li><strong>Repayment &amp; Penal Policy:</strong> Monthly EMIs fall due on the <strong>10th of every month</strong> via NACH / e-Mandate. Penal charges apply only on overdue installments without compounding.</li>
+          </ul>
+          <h4>2. Privacy Policy &amp; Data Usage</h4>
+          <ol>
+            <li>Your KYC (PAN, Aadhaar), income, and bank account details are collected exclusively to process this loan application and generate your Acknowledgement Receipt.</li>
+            <li>Aadhaar digits are automatically redacted in your generated PDF receipt for data security.</li>
+          </ol>
+          <h4>3. Role &amp; Lender Disclosure</h4>
+          <p style="margin:4px 0">This application portal is operated by an <strong>Authorized Loan Facilitation &amp; Application Assistance Desk</strong> (Support Desk: <strong>8351926350</strong>) to collect and forward loan applications for evaluation by <strong>Tata Capital Limited</strong> (CIN: U65990MH1991PLC060670, Regd. Office: 11th Floor, Tower A, Peninsula Business Park, Ganpatrao Kadam Marg, Lower Parel, Mumbai – 400013). Final loan approval and disbursement rest solely with the regulated lender.</p>
+        </div>
+
+        <label style="font-size:.8rem;display:flex;gap:8px;align-items:flex-start;margin-top:8px;cursor:pointer">
+          <input type="checkbox" id="consentChk" style="margin-top:3px">
+          <span>I have reviewed the Key Fact Statement (KFS), Privacy Policy, and Disclosures, and consent to submit my application and share the Acknowledgement PDF via WhatsApp. <b>*</b></span>
+        </label>
+      </div>
+
+      <button type="button" class="btn-next btn-wa" id="submitFinalBtn">Submit &amp; Open WhatsApp for PDF →</button>
+      <button type="button" class="btn-back" id="backToStep3">← Back to Employment &amp; Bank</button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STEP 5: LOCKED ACKNOWLEDGEMENT RECEIPT (ZERO EDIT ACCESS)
+       ========================================================= -->
+  <section class="step" id="step5">
+    <div class="card">
+      <h2 style="color:var(--gr)">✓ Application Submitted &amp; Locked</h2>
+      <p class="sub-txt">Aapka Key Fact Statement &amp; Acknowledgement PDF download ho gaya hai aur WhatsApp khul gaya hai. Bas PDF attach (📎) karke bhej dein.</p>
+
+      <div class="notice-ok">
+        <b>Acknowledgement Number:</b> <span id="finalAppNo"></span><br>
+        <b>Application Date:</b> <span id="finalAppDate"></span><br>
+        <b>First EMI Date (10th):</b> <span id="finalFirstEmi"></span> &nbsp;|&nbsp; <b>Last EMI Date (10th):</b> <span id="finalLastEmi"></span><br>
+        <b>Downloaded PDF File:</b> <span id="finalPdfName"></span>
+      </div>
+
+      <table class="kv-tbl" id="finalLockedTbl"></table>
+
+      <a href="#" target="_blank" rel="noopener" class="btn-next btn-wa" id="waSendBtn">📲 Open WhatsApp &amp; Send PDF (8351926350)</a>
+      <button type="button" class="btn-next" id="reDownloadPdfBtn">📄 Download Acknowledgement PDF Again</button>
+    </div>
+  </section>
+</div>
+
+<!-- Transparent Corporate Footer -->
+<footer class="fo">
+  <div class="wrap" style="padding:0">
+    <strong>AUTHORIZED LOAN FACILITATION &amp; APPLICATION DESK</strong> (Support / WhatsApp: <a href="tel:+918351926350">8351926350</a>)<br>
+    <b>Lending Partner:</b> Tata Capital Limited (CIN: U65990MH1991PLC060670) | Regd. Office: 11th Floor, Tower A, Peninsula Business Park, Ganpatrao Kadam Marg, Lower Parel, Mumbai – 400013, Maharashtra, India.<br>
+    <span style="display:block;margin-top:5px">Disclosure: Final credit sanction, APR, and disbursement are subject to Tata Capital Limited credit policy and KYC/income verification. Credit Shield insurance is optional.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script>
+(function(){
+  var ADMIN_WA = '918351926350';
+  var FIXED_RATE = 6.99;
+  var unit = 'Yr';
+  var photoDataUrl = '';
+  var signDataUrl = '';
+  var lockedRecord = null;
+
+  var appNumber = 'TCL-' + new Date().getFullYear() + '-' + String(Math.floor(100000 + Math.random() * 900000));
+  document.getElementById('appNoBadge').textContent = 'Ack No: ' + appNumber;
+
+  function fmtDateIN(dt){
+    return dt.toLocaleDateString('en-IN', {day:'2-digit', month:'short', year:'numeric'});
+  }
+
+  function getScheduleDates(totalMonths){
+    var today = new Date();
+    var firstDue = new Date(today.getFullYear(), today.getMonth() + 1, 10);
+    var lastDue = new Date(firstDue.getFullYear(), firstDue.getMonth() + Math.max(0, totalMonths - 1), 10);
+    return {
+      today: today,
+      todayStr: fmtDateIN(today),
+      firstDue: firstDue,
+      firstDueStr: fmtDateIN(firstDue),
+      lastDue: lastDue,
+      lastDueStr: fmtDateIN(lastDue)
+    };
+  }
+
+  function byId(id){ return document.getElementById(id); }
+  function parseAmt(v){
+    var n = parseFloat(String(v || '').replace(/[^0-9.]/g, ''));
+    return isNaN(n) ? 0 : n;
+  }
+  function fmtINR(n){ return '₹' + Math.round(Number(n) || 0).toLocaleString('en-IN'); }
+  function fmtRs(n){ return 'Rs. ' + Math.round(Number(n) || 0).toLocaleString('en-IN'); }
+
+  /* Dark Mode */
+  byId('dmBtn').addEventListener('click', function(){
+    var dk = document.documentElement.classList.toggle('dark');
+    this.textContent = dk ? '☀️ Light' : '🌙 Dark';
+  });
+
+  /* 3-Dot Menu & Modals */
+  byId('menuBtn').addEventListener('click', function(e){
+    e.stopPropagation();
+    byId('menuPop').classList.toggle('open');
+  });
+  document.addEventListener('click', function(e){
+    var m = byId('menuPop');
+    if(m.classList.contains('open') && !m.contains(e.target) && e.target !== byId('menuBtn')){
+      m.classList.remove('open');
+    }
+  });
+  byId('contactBtn').addEventListener('click', function(){ byId('contactModal').classList.add('open'); });
+  document.querySelectorAll('#menuPop button[data-modal]').forEach(function(b){
+    b.addEventListener('click', function(){
+      byId('menuPop').classList.remove('open');
+      byId(this.getAttribute('data-modal')).classList.add('open');
+    });
+  });
+  document.querySelectorAll('.modal-x').forEach(function(b){
+    b.addEventListener('click', function(){
+      byId(this.getAttribute('data-close')).classList.remove('open');
+    });
+  });
+  document.querySelectorAll('.modal-bg').forEach(function(bg){
+    bg.addEventListener('click', function(e){ if(e.target === bg) bg.classList.remove('open'); });
+  });
+
+  /* Optional Credit Shield Slabs */
+  function getOptionalInsurance(amt, isOpted){
+    if(!isOpted) return {cover: 0, fee: 0};
+    var cover = 1000000;
+    var fee = 2499;
+    if(amt <= 100000){
+      cover = 1000000; fee = 2499;
+    } else if(amt <= 500000){
+      cover = 2000000; fee = 4999;
+    } else if(amt <= 1000000){
+      cover = 3000000; fee = 7999;
+    } else if(amt <= 1500000){
+      cover = 4000000; fee = 11499;
+    } else {
+      var extra = Math.ceil((amt - 1500000) / 500000);
+      cover = 4000000 + (extra * 1000000);
+      fee = 11499 + (extra * 3500);
+    }
+    return {cover: cover, fee: fee};
+  }
+
+  function computeLoan(){
+    var P = parseAmt(byId('amtInput').value);
+    var tVal = parseFloat(byId('tenInput').value) || 0;
+    var annualR = FIXED_RATE;
+    var N = unit === 'Yr' ? Math.round(tVal * 12) : Math.round(tVal);
+    var dates = getScheduleDates(N);
+    var isOpted = byId('optInsurance').value.indexOf('Opt-In') > -1;
+    var ins = getOptionalInsurance(P, isOpted);
+
+    if(P <= 0 || N <= 0){
+      byId('emiOut').textContent = '₹0';
+      return {P:0, N:0, annualR:annualR, emi:0, totalInt:0, totalPay:0, insOpted:isOpted, insCover:0, insFee:0, dates:dates, schedule:[]};
+    }
+
+    var r = (annualR / 12) / 100;
+    var pow = Math.pow(1 + r, N);
+    var emi = (P * r * pow) / (pow - 1);
+    var totalPay = emi * N;
+    var totalInt = totalPay - P;
+
+    byId('emiOut').textContent = fmtINR(emi);
+    byId('intOut').textContent = fmtINR(totalInt);
+    byId('totOut').textContent = fmtINR(totalPay);
+
+    var bal = P;
+    var schedule = [];
+    for(var m = 1; m <= N; m++){
+      var intM = bal * r;
+      var prinM = emi - intM;
+      var openBal = bal;
+      bal = Math.max(0, bal - prinM);
+      var dueDt = new Date(dates.firstDue.getFullYear(), dates.firstDue.getMonth() + (m - 1), 10);
+      schedule.push({
+        no: m,
+        dateStr: fmtDateIN(dueDt),
+        openBal: openBal,
+        emi: emi,
+        prin: prinM,
+        intr: intM,
+        closeBal: bal
+      });
+    }
+
+    return {
+      P: P, N: N, annualR: annualR, emi: emi,
+      totalInt: totalInt, totalPay: totalPay,
+      insOpted: isOpted, insCover: ins.cover, insFee: ins.fee,
+      dates: dates, schedule: schedule
+    };
+  }
+
+  function refreshStep4Details(){
+    var c = computeLoan();
+    byId('step4KfsTbl').innerHTML = [
+      ['Acknowledgement Number', appNumber],
+      ['Application Date (Today)', c.dates.todayStr],
+      ['Requested Loan Principal', fmtINR(c.P)],
+      ['Interest Rate & APR (Fixed)', '6.99% p.a. (Reducing Yearly Balance) | APR: 6.99%'],
+      ['Processing Fee', '₹0 (Zero Processing Fee)'],
+      ['Tenure & Monthly EMI', c.N + ' Months  |  ' + fmtINR(c.emi) + ' / Month (Due 10th)'],
+      ['First EMI Date → Last EMI Date', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
+      ['Total Interest & Total Payable', 'Interest: ' + fmtINR(c.totalInt) + '  |  Total Payable: ' + fmtINR(c.totalPay)],
+      ['Optional Credit Shield Cover', c.insOpted ? (fmtINR(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh) | Separate Fee: ' + fmtINR(c.insFee)) : 'Opted Out (₹0)']
+    ].map(function(row){
+      return '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td></tr>';
+    }).join('');
+
+    byId('step4ChartBody').innerHTML = c.schedule.map(function(row){
+      return '<tr>' +
+        '<td>' + row.no + '</td>' +
+        '<td>' + row.dateStr + '</td>' +
+        '<td>' + fmtINR(row.emi) + '</td>' +
+        '<td>' + fmtINR(row.prin) + '</td>' +
+        '<td>' + fmtINR(row.intr) + '</td>' +
+        '<td>' + fmtINR(row.closeBal) + '</td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  byId('btnYr').addEventListener('click', function(){
+    unit = 'Yr';
+    byId('btnYr').classList.add('on');
+    byId('btnMo').classList.remove('on');
+    computeLoan();
+  });
+  byId('btnMo').addEventListener('click', function(){
+    unit = 'Mo';
+    byId('btnMo').classList.add('on');
+    byId('btnYr').classList.remove('on');
+    computeLoan();
+  });
+
+  byId('amtInput').addEventListener('blur', function(){
+    var v = parseAmt(this.value);
+    if(v > 0) this.value = Math.round(v).toLocaleString('en-IN');
+    computeLoan();
+  });
+  byId('amtInput').addEventListener('input', computeLoan);
+  byId('tenInput').addEventListener('input', computeLoan);
+  byId('optInsurance').addEventListener('change', refreshStep4Details);
+  computeLoan();
+
+  /* Step Navigation */
+  var stepTitles = {
+    1: 'Step 1 of 5 • Loan Quote & Tenure',
+    2: 'Step 2 of 5 • Applicant KYC Details',
+    3: 'Step 3 of 5 • Employment, Bank & Documents',
+    4: 'Step 4 of 5 • Key Fact Statement & Consent',
+    5: 'Step 5 of 5 • Acknowledgement Locked & Submitted'
+  };
+  var stepWidths = {1:'20%', 2:'40%', 3:'65%', 4:'85%', 5:'100%'};
+
+  function goStep(n){
+    if(lockedRecord && n < 5) return;
+    [1,2,3,4,5].forEach(function(i){
+      byId('step' + i).classList.toggle('active', i === n);
+    });
+    byId('progLabel').textContent = stepTitles[n];
+    byId('progFill').style.width = stepWidths[n];
+    if(n === 4) refreshStep4Details();
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  byId('logoBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    if(!lockedRecord) goStep(1);
+  });
+
+  byId('nextToStep2').addEventListener('click', function(){
+    var c = computeLoan();
+    if(c.P < 10000 || c.N < 1){
+      alert('Please enter a valid Loan Amount (minimum ₹10,000) and Tenure.');
+      return;
+    }
+    goStep(2);
+  });
+
+  byId('backToStep1').addEventListener('click', function(){ goStep(1); });
+
+  byId('nextToStep3').addEventListener('click', function(){
+    var reqIds = ['fullName','fatherName','dob','mobile','pan','aadhaar','address','city','state','pincode'];
+    for(var i = 0; i < reqIds.length; i++){
+      var el = byId(reqIds[i]);
+      if(!el.value.trim()){
+        alert('Please fill all mandatory (*) personal and KYC fields before clicking Next.');
+        el.focus();
+        return;
+      }
+    }
+    if(!/^[6-9]\d{9}$/.test(byId('mobile').value.replace(/\D/g, ''))){
+      alert('Please enter a valid 10-digit mobile number.');
+      byId('mobile').focus();
+      return;
+    }
+    if(!/^[A-Z]{5}[0-9]{4}[A-Z]{1}$/.test(byId('pan').value.trim().toUpperCase())){
+      alert('Please enter a valid 10-character PAN number (e.g. ABCDE1234F).');
+      byId('pan').focus();
+      return;
+    }
+    if(!/^\d{12}$/.test(byId('aadhaar').value.replace(/\D/g, ''))){
+      alert('Please enter a valid 12-digit Aadhaar number.');
+      byId('aadhaar').focus();
+      return;
+    }
+    goStep(3);
+  });
+
+  byId('backToStep2').addEventListener('click', function(){ goStep(2); });
+
+  byId('nextToStep4').addEventListener('click', function(){
+    var reqIds = ['companyName','monthlyIncome','bankName','accountNo','ifsc'];
+    for(var i = 0; i < reqIds.length; i++){
+      var el = byId(reqIds[i]);
+      if(!el.value.trim()){
+        alert('Please fill all mandatory (*) employment and bank account fields.');
+        el.focus();
+        return;
+      }
+    }
+    if(!/^[A-Z]{4}0[A-Z0-9]{6}$/.test(byId('ifsc').value.trim().toUpperCase())){
+      alert('Please enter a valid 11-character IFSC code (e.g. SBIN0001234).');
+      byId('ifsc').focus();
+      return;
+    }
+    goStep(4);
+  });
+
+  byId('backToStep3').addEventListener('click', function(){ goStep(3); });
+
+  /* File Previews + Capture Photo & Signature for PDF */
+  function bindPreview(inpId, pvId, kind){
+    byId(inpId).addEventListener('change', function(){
+      var box = byId(pvId);
+      box.innerHTML = '';
+      if(!this.files) return;
+      Array.from(this.files).forEach(function(file){
+        if(file.type && file.type.indexOf('image/') === 0){
+          var r = new FileReader();
+          r.onload = function(ev){
+            var im = document.createElement('img');
+            im.src = ev.target.result;
+            box.appendChild(im);
+            if(kind === 'photo') photoDataUrl = ev.target.result;
+            if(kind === 'sign') signDataUrl = ev.target.result;
+          };
+          r.readAsDataURL(file);
+        } else {
+          var d = document.createElement('div');
+          d.style.fontSize = '.75rem';
+          d.textContent = '📄 ' + file.name;
+          box.appendChild(d);
+        }
+      });
+    });
+  }
+  bindPreview('photoFile', 'pvPhoto', 'photo');
+  bindPreview('signFile', 'pvSign', 'sign');
+  bindPreview('panFile', 'pvPan', 'doc');
+  bindPreview('aadhaarFile', 'pvAadhaar', 'doc');
+
+  /* =========================================================
+     RBI-ALIGNED KFS & ACKNOWLEDGEMENT PDF GENERATOR
+     ========================================================= */
+  function drawCorporateHeaderFooter(doc, pageNum, totalPages, refNo){
+    doc.setFillColor(0, 38, 99);
+    doc.rect(0, 0, 210, 7, 'F');
+    doc.setFillColor(0, 70, 173);
+    doc.rect(0, 7, 210, 19, 'F');
+    doc.setFillColor(199, 212, 0);
+    doc.rect(0, 26, 210, 2.8, 'F');
+
+    doc.setFillColor(14, 116, 214);
+    doc.triangle(165, 7, 210, 7, 210, 26, 'F');
+
+    doc.setTextColor(255, 255, 255);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(6.8);
+    doc.text('LOAN APPLICATION ACKNOWLEDGEMENT & KEY FACT STATEMENT (KFS)', 14, 4.8);
+    doc.text('ACK NO: ' + refNo, 196, 4.8, {align: 'right'});
+
+    doc.setFontSize(14);
+    doc.text('TATA CAPITAL LOAN FACILITATION DESK', 14, 15.2);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(7.1);
+    doc.text('Lending Partner: Tata Capital Limited (CIN: U65990MH1991PLC060670) | Regd. Office: Lower Parel, Mumbai - 400013', 14, 20.2);
+    doc.text('Application Assistance Desk / WhatsApp: +91 8351926350  |  Lender Customer Care: 1860 267 6060', 14, 24.1);
+
+    doc.setFillColor(241, 245, 249);
+    doc.rect(0, 281, 210, 16, 'F');
+    doc.setFillColor(0, 70, 173);
+    doc.rect(0, 281, 210, 0.8, 'F');
+
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(7.1);
+    doc.setTextColor(0, 70, 173);
+    doc.text('Authorized Loan Facilitation Desk (8351926350)  |  Lending Partner: Tata Capital Limited', 14, 286.5);
+    doc.setFont('helvetica', 'normal');
+    doc.setTextColor(71, 85, 105);
+    doc.text('Note: Final sanction & disbursement are subject to credit appraisal and document verification.', 14, 291);
+    doc.setFont('helvetica', 'bold');
+    doc.setTextColor(0, 70, 173);
+    doc.text('Page ' + pageNum + ' of ' + totalPages, 196, 288.5, {align: 'right'});
+  }
+
+  function drawSectionTitle(doc, y, title){
+    doc.setFillColor(238, 244, 251);
+    doc.roundedRect(14, y, 182, 7.5, 1.5, 1.5, 'F');
+    doc.setFillColor(0, 70, 173);
+    doc.rect(14, y, 3, 7.5, 'F');
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(8.5);
+    doc.setTextColor(0, 70, 173);
+    doc.text(title, 20, y + 5.2);
+    return y + 9.2;
+  }
+
+  function generateCorporatePDF(rec, doSave){
+    var fileName = rec.appNo + '_' + rec.fullName.replace(/[^a-zA-Z0-9_-]+/g, '_') + '_KFS_Acknowledgement.pdf';
+    if(!window.jspdf || !window.jspdf.jsPDF) return fileName;
+
+    var doc = new window.jspdf.jsPDF('p', 'mm', 'a4');
+    var c = rec.calc;
+
+    doc.setFillColor(248, 250, 252);
+    doc.setDrawColor(203, 213, 225);
+    doc.roundedRect(14, 31, 182, 14, 2, 2, 'FD');
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(10);
+    doc.setTextColor(15, 23, 42);
+    doc.text('APPLICATION ACKNOWLEDGEMENT, KEY FACT STATEMENT & REPAYMENT CHART', 18, 37);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(7.5);
+    doc.setTextColor(71, 85, 105);
+    doc.text('Ack No: ' + rec.appNo + '  |  Date: ' + c.dates.todayStr + '  |  First EMI (10th): ' + c.dates.firstDueStr + '  |  Last EMI (10th): ' + c.dates.lastDueStr, 18, 42.2);
+
+    var kpis = [
+      {lbl: 'LOAN PRINCIPAL', val: fmtRs(c.P), bg: [238, 244, 251], bd: [0, 70, 173], tc: [0, 70, 173]},
+      {lbl: 'MONTHLY EMI (10TH)', val: fmtRs(c.emi), bg: [238, 244, 251], bd: [0, 70, 173], tc: [0, 70, 173]},
+      {lbl: 'FIXED INTEREST / APR', val: '6.99% p.a.', bg: [236, 253, 245], bd: [18, 140, 74], tc: [18, 140, 74]},
+      {lbl: 'OPTIONAL INS. FEE', val: fmtRs(c.insFee), bg: [248, 250, 252], bd: [100, 116, 139], tc: [51, 65, 85]}
+    ];
+    for(var i = 0; i < kpis.length; i++){
+      var x = 14 + (i * 46.2);
+      var k = kpis[i];
+      doc.setFillColor(k.bg[0], k.bg[1], k.bg[2]);
+      doc.setDrawColor(k.bd[0], k.bd[1], k.bd[2]);
+      doc.roundedRect(x, 47.5, 43.4, 14.5, 1.8, 1.8, 'FD');
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(6.4);
+      doc.setTextColor(71, 85, 105);
+      doc.text(k.lbl, x + 21.7, 52.5, {align: 'center'});
+      doc.setFontSize(8.7);
+      doc.setTextColor(k.tc[0], k.tc[1], k.tc[2]);
+      doc.text(k.val, x + 21.7, 59.3, {align: 'center'});
+    }
+
+    var y1 = drawSectionTitle(doc, 65, 'SECTION 1: APPLICANT KYC, EMPLOYMENT & DISBURSEMENT BANK DETAILS');
+    if(photoDataUrl){
+      try{
+        doc.setDrawColor(0, 70, 173);
+        doc.rect(169, y1, 27, 32);
+        doc.addImage(photoDataUrl, 'JPEG', 169.8, y1 + 0.8, 25.4, 26.5);
+        doc.setFontSize(6.2);
+        doc.setTextColor(71, 85, 105);
+        doc.text('APPLICANT PHOTO', 182.5, y1 + 30.5, {align: 'center'});
+      }catch(e){}
+    }
+
+    doc.autoTable({
+      startY: y1,
+      margin: {top: 32, bottom: 20, left: 14, right: photoDataUrl ? 43 : 14},
+      head: [['Applicant Parameter', 'Submitted Information']],
+      body: [
+        ['Acknowledgement No. & Date', rec.appNo + '   |   Date: ' + c.dates.todayStr],
+        ['Applicant Full Name', rec.fullName],
+        ['Father / Spouse Name', rec.fatherName],
+        ['Date of Birth & Gender', rec.dob + '   |   Gender: ' + rec.gender],
+        ['Mobile & Email', '+91 ' + rec.mobile + '   |   ' + (rec.email || '-')],
+        ['PAN Card & Aadhaar No.', rec.pan + '   |   [Aadhaar Redacted]'],
+        ['Residential Address', rec.address + ', ' + rec.city + ', ' + rec.state + ' - ' + rec.pincode + ' (' + rec.residenceType + ')'],
+        ['Employment & Income', rec.empType + ' (' + rec.companyName + ')   |   Monthly Income: ' + fmtRs(rec.monthlyIncome)],
+        ['Disbursement Bank A/C', rec.bankName + ' (' + rec.accType + ')   |   A/C: ' + rec.accountNo + '   |   IFSC: ' + rec.ifsc]
+      ],
+      theme: 'grid',
+      headStyles: {fillColor: [0, 70, 173], textColor: 255, fontSize: 8.1},
+      styles: {fontSize: 7.7, cellPadding: 1.75}
+    });
+
+    var y2 = drawSectionTitle(doc, doc.lastAutoTable.finalY + 4.5, 'SECTION 2: KEY FACT STATEMENT (KFS) & OPTIONAL CREDIT SHIELD SUMMARY');
+    doc.autoTable({
+      startY: y2,
+      margin: {top: 32, bottom: 20, left: 14, right: 14},
+      head: [['KFS Disclosure Parameter', 'Agreed Terms & Figures']],
+      body: [
+        ['Loan Facility & Purpose', rec.loanProduct + ' (' + rec.loanPurpose + ')'],
+        ['Requested Loan Principal', fmtRs(c.P) + '  (Processing Fee: Rs. 0)'],
+        ['Tenure & Reducing Rate', c.N + ' Months   @   6.99% p.a. (Fixed Reducing Yearly) | APR: 6.99%'],
+        ['Monthly EMI (10th of Month)', fmtRs(c.emi) + ' / Month'],
+        ['First EMI Date & Last EMI Date', 'First Due: ' + c.dates.firstDueStr + '   |   Final Maturity Due: ' + c.dates.lastDueStr],
+        ['Total Interest & Total Payable', 'Total Interest: ' + fmtRs(c.totalInt) + '   |   Total Loan Repayment: ' + fmtRs(c.totalPay)],
+        ['Optional Credit Shield Status', rec.optInsurance],
+        ['Credit Shield Cover & Fee', c.insOpted ? (fmtRs(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh) | Separate Fee: ' + fmtRs(c.insFee)) : 'Not Opted (Rs. 0)'],
+        ['Registered Nominee', c.insOpted ? ((rec.nomineeName || '-') + ' (' + (rec.nomineeRel || '-') + ')') : 'Not Applicable']
+      ],
+      theme: 'grid',
+      headStyles: {fillColor: [18, 140, 74], textColor: 255, fontSize: 8.1},
+      styles: {fontSize: 7.7, cellPadding: 1.75}
+    });
+
+    var y3 = doc.lastAutoTable.finalY + 4.5;
+    if(y3 > 210){ doc.addPage(); y3 = 32; }
+    y3 = drawSectionTitle(doc, y3, 'SECTION 3: TRANSPARENT DISCLOSURES, PRIVACY & APPLICANT DECLARATION');
+
+    doc.setFillColor(248, 250, 252);
+    doc.setDrawColor(203, 213, 225);
+    doc.roundedRect(14, y3, 182, 42, 1.8, 1.8, 'FD');
+
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(7.5);
+    doc.setTextColor(0, 70, 173);
+    doc.text('1. KEY FACT STATEMENT & OPTIONAL INSURANCE DISCLOSURE:', 17, y3 + 4.5);
+    doc.setFont('helvetica', 'normal');
+    doc.setTextColor(30, 41, 59);
+    doc.setFontSize(7.1);
+    doc.text(doc.splitTextToSize(
+      '• Reducing Yearly Interest (6.99% p.a.): Interest is calculated strictly on the reducing principal balance each month.\n' +
+      '• Optional Credit Shield: Credit Shield / Life & Health insurance is optional and kept separate from sanctioned loan principal.\n' +
+      '• Automatic 10th EMI Schedule: First installment starts next month on ' + c.dates.firstDueStr + ' and runs until ' + c.dates.lastDueStr + '.',
+      176
+    ), 17, y3 + 8.3);
+
+    doc.setFont('helvetica', 'bold');
+    doc.setTextColor(0, 70, 173);
+    doc.text('2. PRIVACY & APPLICANT AUTHORIZATION:', 17, y3 + 22.5);
+    doc.setFont('helvetica', 'normal');
+    doc.setTextColor(30, 41, 59);
+    doc.text(doc.splitTextToSize(
+      '• Facilitation Role: Application collected via Authorized Loan Facilitation Desk (8351926350) for evaluation by Tata Capital Limited.\n' +
+      '• Declaration: I/We (' + rec.fullName + ') confirm that all submitted KYC, income, and bank details are true and authorize loan processing and disbursement to ' + rec.bankName + ' A/C ' + rec.accountNo + ' upon verification.',
+      176
+    ), 17, y3 + 26.3);
+
+    var sy = y3 + 44.5;
+    if(sy > 260){ doc.addPage(); sy = 32; }
+    doc.setDrawColor(148, 163, 184);
+    doc.roundedRect(14, sy, 182, 15, 1.5, 1.5, 'D');
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(7.5);
+    doc.setTextColor(15, 23, 42);
+    doc.text('Applicant Consent Recorded: ' + rec.fullName, 18, sy + 6);
+    doc.setFont('helvetica', 'normal');
+    doc.setTextColor(71, 85, 105);
+    doc.text('Ack No: ' + rec.appNo + '   |   Date: ' + c.dates.todayStr, 18, sy + 11);
+
+    if(signDataUrl){
+      try{
+        doc.addImage(signDataUrl, 'JPEG', 152, sy + 1, 38, 10);
+        doc.setFontSize(6.4);
+        doc.text('Applicant Signature', 171, sy + 13.8, {align: 'center'});
+      }catch(e){}
+    } else {
+      doc.setFontSize(7);
+      doc.text('[Digital Consent Verified]', 171, sy + 9, {align: 'center'});
+    }
+
+    doc.addPage();
+    var y4 = drawSectionTitle(doc, 32, 'SECTION 4: MONTHLY REPAYMENT SCHEDULE (10TH OF EVERY MONTH – ' + c.N + ' EMIs)');
+
+    var bodyRows = c.schedule.map(function(row){
+      return [
+        String(row.no),
+        row.dateStr,
+        fmtRs(row.openBal),
+        fmtRs(row.emi),
+        fmtRs(row.prin),
+        fmtRs(row.intr),
+        fmtRs(row.closeBal)
+      ];
+    });
+
+    doc.autoTable({
+      startY: y4,
+      margin: {top: 32, bottom: 20, left: 14, right: 14},
+      head: [['EMI #', 'Due Date (10th)', 'Opening Bal.', 'Monthly EMI', 'Principal', 'Interest', 'Closing Bal.']],
+      body: bodyRows,
+      theme: 'striped',
+      headStyles: {fillColor: [0, 70, 173], textColor: 255, fontSize: 7.7},
+      styles: {fontSize: 7.3, cellPadding: 1.65, halign: 'right'},
+      columnStyles: {0: {halign: 'center'}, 1: {halign: 'center'}}
+    });
+
+    var totalPages = doc.internal.getNumberOfPages();
+    for(var p = 1; p <= totalPages; p++){
+      doc.setPage(p);
+      drawCorporateHeaderFooter(doc, p, totalPages, rec.appNo);
+    }
+
+    if(doSave){
+      doc.save(fileName);
+    }
+    return fileName;
+  }
+
+  /* Submit -> Lock Everything + Download PDF + Direct Open WhatsApp */
+  byId('submitFinalBtn').addEventListener('click', function(){
+    var c = computeLoan();
+    if(c.insOpted && (!byId('nomineeName').value.trim() || !byId('nomineeRel').value.trim())){
+      alert('Please enter Nominee Name and Relation for your opted Credit Shield cover.');
+      byId('nomineeName').focus();
+      return;
+    }
+    if(!byId('consentChk').checked){
+      alert('Please accept the Key Fact Statement, Privacy Policy & Consent before submitting.');
+      byId('consentChk').focus();
+      return;
+    }
+
+    var gRadio = document.querySelector('input[name="gender"]:checked');
+    var rec = {
+      appNo: appNumber,
+      loanProduct: byId('loanProduct').value,
+      loanPurpose: byId('loanPurpose').value.trim(),
+      optInsurance: byId('optInsurance').value,
+      nomineeName: byId('nomineeName').value.trim(),
+      nomineeRel: byId('nomineeRel').value.trim(),
+      fullName: byId('fullName').value.trim(),
+      fatherName: byId('fatherName').value.trim(),
+      dob: byId('dob').value,
+      gender: gRadio ? gRadio.value : 'Male',
+      mobile: byId('mobile').value.trim(),
+      email: byId('email').value.trim(),
+      pan: byId('pan').value.trim().toUpperCase(),
+      address: byId('address').value.trim(),
+      city: byId('city').value.trim(),
+      state: byId('state').value.trim(),
+      pincode: byId('pincode').value.trim(),
+      residenceType: byId('residenceType').value,
+      empType: byId('empType').value,
+      companyName: byId('companyName').value.trim(),
+      monthlyIncome: byId('monthlyIncome').value,
+      bankName: byId('bankName').value.trim(),
+      accType: byId('accType').value,
+      accountNo: byId('accountNo').value.trim(),
+      ifsc: byId('ifsc').value.trim().toUpperCase(),
+      calc: c
+    };
+    lockedRecord = rec;
+
+    document.querySelectorAll('input, select, textarea').forEach(function(el){
+      if(el.id !== 'langSel') el.disabled = true;
+    });
+
+    var pdfName = generateCorporatePDF(rec, true);
+
+    byId('finalAppNo').textContent = rec.appNo;
+    byId('finalAppDate').textContent = c.dates.todayStr;
+    byId('finalFirstEmi').textContent = c.dates.firstDueStr;
+    byId('finalLastEmi').textContent = c.dates.lastDueStr;
+    byId('finalPdfName').textContent = pdfName;
+
+    byId('finalLockedTbl').innerHTML = [
+      ['Acknowledgement Number', rec.appNo],
+      ['Application Date', c.dates.todayStr],
+      ['Applicant Name', rec.fullName + ' (' + rec.gender + ')'],
+      ['Mobile / PAN', '+91 ' + rec.mobile + '  |  ' + rec.pan],
+      ['Loan Amount & Tenure', fmtINR(c.P) + '  |  ' + c.N + ' Months @ 6.99% Fixed'],
+      ['Monthly EMI (10th)', fmtINR(c.emi)],
+      ['First EMI → Last EMI', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
+      ['Optional Credit Shield', c.insOpted ? (fmtINR(c.insCover) + ' Cover | Fee: ' + fmtINR(c.insFee)) : 'Opted Out (₹0)'],
+      ['Bank A/C & IFSC', rec.bankName + ' (' + rec.accountNo + ' | ' + rec.ifsc + ')']
+    ].map(function(r){ return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('');
+
+    var waText =
+      '*LOAN APPLICATION ACKNOWLEDGEMENT (KFS)*\n' +
+      'Ack No: *' + rec.appNo + '* | Date: ' + c.dates.todayStr + '\n' +
+      'Applicant: *' + rec.fullName + '* (+91 ' + rec.mobile + ')\n' +
+      'Loan: *' + fmtINR(c.P) + '* | Tenure: *' + c.N + ' Months* @ *6.99% Fixed Reducing*\n' +
+      'Monthly EMI (10th): *' + fmtINR(c.emi) + '*\n' +
+      'First EMI Date: *' + c.dates.firstDueStr + '* | Last EMI Date: *' + c.dates.lastDueStr + '*\n' +
+      'Optional Credit Shield: ' + (c.insOpted ? (fmtINR(c.insCover) + ' Cover') : 'Opted Out') + '\n' +
+      '_(Attaching KFS & Acknowledgement PDF: ' + pdfName + ')_';
+
+    var waUrl = 'https://wa.me/' + ADMIN_WA + '?text=' + encodeURIComponent(waText);
+    byId('waSendBtn').href = waUrl;
+
+    goStep(5);
+    window.location.href = waUrl;
+  });
+
+  byId('reDownloadPdfBtn').addEventListener('click', function(){
+    if(lockedRecord) generateCorporatePDF(lockedRecord, true);
+  });
+
+  var langs = {en:'English',hi:'हिन्दी',mr:'मराठी',gu:'ગુજરાતી',ml:'മലയാളം',ta:'தமிழ்',te:'తెలుగు',kn:'ಕನ್ನಡ',bn:'বাংলা',pa:'ਪੰਜਾਬੀ'};
+  var sel = byId('langSel');
+  sel.innerHTML = Object.keys(langs).map(function(k){ return '<option value="' + k + '">' + langs[k] + '</option>'; }).join('');
+  sel.addEventListener('change', function(){
+    var cb = document.querySelector('select.goog-te-combo');
+    if(cb){ cb.value = this.value; cb.dispatchEvent(new Event('change')); }
+  });
+})();
+function gtInit(){
+  try{
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,hi,mr,gu,ml,ta,te,kn,bn,pa',autoDisplay:false},'gt');
+  }catch(e){}
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=gtInit" async defer></script>
+</body>
+</html>
